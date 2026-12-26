@@ -2,7 +2,7 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "Social thought since 2010",
   "home_page_url": "https://github.com/Kostazk/reading-lists/blob/main/social-thought-map.md",
-  "feed_url": "https://raw.githubusercontent.com/Kostazk/reading-lists/main/social-thought.json",
+  "feed_url": "https://kostazk.github.io/reading-lists/social-thought.json",
   "description": "The works that have become reference points, with a short way in to each, and what has newly become essential.",
   "language": "en",
   "_anagnost": {

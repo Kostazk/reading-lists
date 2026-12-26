@@ -4,8 +4,8 @@
     <title>Reading lists</title>
   </head>
   <body>
-    <outline type="rss" text="AI thinking: weekly digest" title="AI thinking: weekly digest" description="What to read each week on the philosophy, politics and culture of AI." xmlUrl="https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-weekly.json" htmlUrl="https://github.com/Kostazk/reading-lists/blob/main/digest.md"/>
-    <outline type="rss" text="The Academic Layer" title="The Academic Layer" description="Thinking about AI, a reading syllabus: the background reading, in units." xmlUrl="https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-syllabus.json" htmlUrl="https://github.com/Kostazk/reading-lists/blob/main/syllabus.md"/>
-    <outline type="rss" text="Social thought since 2010" title="Social thought since 2010" description="The works that have become reference points, with a short way in to each, and what has newly become essential." xmlUrl="https://raw.githubusercontent.com/Kostazk/reading-lists/main/social-thought.json" htmlUrl="https://github.com/Kostazk/reading-lists/blob/main/social-thought-map.md"/>
+    <outline type="rss" text="AI thinking: weekly digest" title="AI thinking: weekly digest" description="What to read each week on the philosophy, politics and culture of AI." xmlUrl="https://kostazk.github.io/reading-lists/ai-weekly.json" htmlUrl="https://github.com/Kostazk/reading-lists/blob/main/digest.md"/>
+    <outline type="rss" text="The Academic Layer" title="The Academic Layer" description="Thinking about AI, a reading syllabus: the background reading, in units." xmlUrl="https://kostazk.github.io/reading-lists/ai-syllabus.json" htmlUrl="https://github.com/Kostazk/reading-lists/blob/main/syllabus.md"/>
+    <outline type="rss" text="Social thought since 2010" title="Social thought since 2010" description="The works that have become reference points, with a short way in to each, and what has newly become essential." xmlUrl="https://kostazk.github.io/reading-lists/social-thought.json" htmlUrl="https://github.com/Kostazk/reading-lists/blob/main/social-thought-map.md"/>
   </body>
 </opml>

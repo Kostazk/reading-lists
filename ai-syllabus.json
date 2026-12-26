@@ -2,7 +2,7 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "The Academic Layer",
   "home_page_url": "https://github.com/Kostazk/reading-lists/blob/main/syllabus.md",
-  "feed_url": "https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-syllabus.json",
+  "feed_url": "https://kostazk.github.io/reading-lists/ai-syllabus.json",
   "description": "Thinking about AI, a reading syllabus: the background reading, in units.",
   "language": "en",
   "_anagnost": {
@@ -93,7 +93,8 @@
         "section": "unit-1",
         "venue": "FAccT",
         "published": "2021",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -183,7 +184,9 @@
         "section": "unit-2",
         "venue": "Communications of the ACM",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 41,
+        "paywalled": false
       }
     },
     {
@@ -207,7 +210,9 @@
         "section": "unit-2",
         "venue": "arXiv",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 68,
+        "paywalled": false
       }
     },
     {
@@ -231,7 +236,9 @@
         "section": "unit-2",
         "venue": "arXiv",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 108,
+        "paywalled": false
       }
     },
     {
@@ -255,7 +262,9 @@
         "section": "unit-2",
         "venue": "TACL",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 46,
+        "paywalled": false
       }
     },
     {
@@ -279,7 +288,9 @@
         "section": "unit-2",
         "venue": "Computational Linguistics",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 26,
+        "paywalled": false
       }
     },
     {
@@ -306,7 +317,9 @@
         "section": "unit-2",
         "venue": "Ethics and Information Technology",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 40,
+        "paywalled": false
       }
     },
     {
@@ -348,7 +361,9 @@
         "section": "unit-3",
         "venue": "Boston Review",
         "published": "2023",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 36,
+        "paywalled": false
       }
     },
     {
@@ -375,7 +390,9 @@
         "section": "unit-3",
         "venue": "arXiv",
         "published": "2023",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 181,
+        "paywalled": false
       }
     },
     {
@@ -396,7 +413,8 @@
         "section": "unit-3",
         "venue": "Behavioral and Brain Sciences",
         "published": "2025–26",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": true
       }
     },
     {
@@ -417,7 +435,8 @@
         "section": "unit-3",
         "venue": "PhilArchive",
         "published": "2025–26",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -465,7 +484,8 @@
         "section": "unit-4",
         "venue": "Perspectives on Psychological Science",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -495,7 +515,8 @@
         "section": "unit-4",
         "venue": "Science",
         "published": "2025",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": true
       }
     },
     {
@@ -519,7 +540,9 @@
         "section": "unit-4",
         "venue": "Knight First Amendment Institute",
         "published": "May 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 48,
+        "paywalled": false
       }
     },
     {
@@ -540,7 +563,8 @@
         "section": "unit-4",
         "venue": "Dædalus",
         "published": "2026",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -564,7 +588,9 @@
         "section": "unit-4",
         "venue": "Sociologica",
         "published": "2026",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 54,
+        "paywalled": false
       }
     },
     {
@@ -585,7 +611,8 @@
         "section": "unit-4",
         "venue": "MIT Press",
         "published": "2022",
-        "label": "Book"
+        "label": "Book",
+        "paywalled": false
       }
     },
     {
@@ -651,7 +678,9 @@
         "section": "unit-5",
         "venue": "Boston Review",
         "published": "2024",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 36,
+        "paywalled": false
       }
     },
     {
@@ -717,7 +746,8 @@
         "section": "unit-5",
         "venue": "Dædalus",
         "published": "1980",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -741,7 +771,8 @@
         "section": "unit-5",
         "venue": "Journal of Economic Perspectives 33(2)",
         "published": "2019",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -807,7 +838,9 @@
         "section": "unit-6",
         "venue": "Knight First Amendment Institute",
         "published": "Apr 2025",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 75,
+        "paywalled": false
       }
     },
     {
@@ -834,7 +867,9 @@
         "section": "unit-6",
         "venue": "AI Futures Project",
         "published": "Apr 2025",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 71,
+        "paywalled": false
       }
     },
     {
@@ -855,7 +890,9 @@
         "section": "unit-6",
         "venue": "Asterisk",
         "published": "Nov 2025",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 17,
+        "paywalled": false
       }
     },
     {
@@ -876,7 +913,9 @@
         "section": "unit-6",
         "venue": "Personal essays",
         "published": "2024",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 67,
+        "paywalled": false
       }
     },
     {
@@ -897,7 +936,9 @@
         "section": "unit-6",
         "venue": "Personal essays",
         "published": "Jan 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 96,
+        "paywalled": false
       }
     },
     {
@@ -924,7 +965,9 @@
         "section": "unit-6",
         "venue": "arXiv / ICML",
         "published": "2025",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 63,
+        "paywalled": false
       }
     },
     {
@@ -945,7 +988,9 @@
         "section": "unit-6",
         "venue": "Philosophical Studies",
         "published": "2025",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 52,
+        "paywalled": false
       }
     },
     {
@@ -966,7 +1011,9 @@
         "section": "interlude",
         "venue": "Personal blog and X",
         "published": "Feb 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 24,
+        "paywalled": false
       }
     },
     {
@@ -1011,7 +1058,9 @@
         "section": "interlude",
         "venue": "Substack",
         "published": "Feb 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 36,
+        "paywalled": false
       }
     },
     {
@@ -1032,7 +1081,9 @@
         "section": "interlude",
         "venue": "Substack",
         "published": "Feb 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 33,
+        "paywalled": false
       }
     },
     {
@@ -1053,7 +1104,9 @@
         "section": "interlude",
         "venue": "Substack",
         "published": "Feb 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 7,
+        "paywalled": false
       }
     },
     {
@@ -1074,7 +1127,8 @@
         "section": "interlude",
         "venue": "Harper's",
         "published": "Mar 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 47
       }
     },
     {
@@ -1095,7 +1149,9 @@
         "section": "interlude",
         "venue": "The Algorithmic Bridge",
         "published": "Feb 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 10,
+        "paywalled": false
       }
     },
     {
@@ -1200,7 +1256,9 @@
         "section": "unit-7",
         "venue": "n+1 (via Truthdig)",
         "published": "2025",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 20,
+        "paywalled": false
       }
     },
     {
@@ -1221,7 +1279,9 @@
         "section": "unit-7",
         "venue": "Substack",
         "published": "2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 14,
+        "paywalled": false
       }
     },
     {
@@ -1242,7 +1302,9 @@
         "section": "unit-7",
         "venue": "Substack",
         "published": "2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 31,
+        "paywalled": false
       }
     },
     {
@@ -1266,7 +1328,9 @@
         "section": "unit-7",
         "venue": "Science Advances 10(28)",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 41,
+        "paywalled": false
       }
     },
     {
@@ -1290,7 +1354,9 @@
         "section": "unit-7",
         "venue": "Learning, Media and Technology",
         "published": "2025",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 32,
+        "paywalled": false
       }
     },
     {
@@ -1335,7 +1401,9 @@
         "section": "unit-8",
         "venue": "Shtetl-Optimized (republished by UT Austin, 2026)",
         "published": "2025",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 27,
+        "paywalled": false
       }
     },
     {
@@ -1398,7 +1466,9 @@
         "section": "unit-8",
         "venue": "Holy See",
         "published": "Jan 2025",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 65,
+        "paywalled": false
       }
     },
     {
@@ -1419,7 +1489,9 @@
         "section": "unit-8",
         "venue": "Encyclical",
         "published": "May 2026",
-        "label": "Essay"
+        "label": "Essay",
+        "minutes": 190,
+        "paywalled": false
       }
     },
     {
@@ -1443,7 +1515,8 @@
         "section": "unit-8",
         "venue": "Journal of Business Ethics 185",
         "published": "2023",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": false
       }
     },
     {
@@ -1467,7 +1540,9 @@
         "section": "unit-8",
         "venue": "Journal of Business Ethics 202",
         "published": "2025",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 51,
+        "paywalled": false
       }
     },
     {
@@ -1555,7 +1630,8 @@
       "_anagnost": {
         "section": "unit-9",
         "venue": "Sociologica",
-        "published": "2024–25"
+        "published": "2024–25",
+        "paywalled": false
       }
     },
     {
@@ -1567,7 +1643,8 @@
       "_anagnost": {
         "section": "unit-9",
         "venue": "Dædalus",
-        "published": "2026"
+        "published": "2026",
+        "paywalled": false
       }
     },
     {
@@ -1579,7 +1656,8 @@
       "_anagnost": {
         "section": "unit-9",
         "venue": "Dædalus",
-        "published": "Fall 2026"
+        "published": "Fall 2026",
+        "paywalled": false
       }
     },
     {
@@ -1615,7 +1693,9 @@
         "section": "unit-10",
         "venue": "FAccT",
         "published": "2021",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 52,
+        "paywalled": false
       }
     },
     {
@@ -1648,7 +1728,9 @@
         "section": "unit-10",
         "venue": "NeurIPS Datasets and Benchmarks",
         "published": "2021",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 36,
+        "paywalled": false
       }
     },
     {
@@ -1669,7 +1751,8 @@
         "section": "unit-10",
         "venue": "American Psychologist 50(9)",
         "published": "1995",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": true
       }
     },
     {
@@ -1714,7 +1797,8 @@
         "section": "unit-10",
         "venue": "Annual Review of Sociology 24",
         "published": "1998",
-        "label": "Academic"
+        "label": "Academic",
+        "paywalled": true
       }
     },
     {
@@ -1777,7 +1861,9 @@
         "section": "unit-10",
         "venue": "Minds and Machines 30(3)",
         "published": "2020",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 63,
+        "paywalled": false
       }
     },
     {
@@ -1801,7 +1887,8 @@
         "section": "unit-10",
         "venue": "DeepMind blog",
         "published": "Apr 2020",
-        "label": "Essay"
+        "label": "Essay",
+        "paywalled": false
       }
     },
     {
@@ -1825,7 +1912,9 @@
         "section": "unit-10",
         "venue": "ICML (PMLR 235)",
         "published": "2024",
-        "label": "Academic"
+        "label": "Academic",
+        "minutes": 36,
+        "paywalled": false
       }
     },
     {

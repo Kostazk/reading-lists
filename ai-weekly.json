@@ -2,7 +2,7 @@
   "version": "https://jsonfeed.org/version/1.1",
   "title": "AI thinking: weekly digest",
   "home_page_url": "https://github.com/Kostazk/reading-lists/blob/main/digest.md",
-  "feed_url": "https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-weekly.json",
+  "feed_url": "https://kostazk.github.io/reading-lists/ai-weekly.json",
   "description": "What to read each week on the philosophy, politics and culture of AI.",
   "language": "en",
   "_anagnost": {

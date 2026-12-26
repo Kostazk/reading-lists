@@ -9,7 +9,7 @@
 
 The same lists as [JSON Feed](https://www.jsonfeed.org/), for any feed reader that supports it:
 
-- [AI thinking: weekly digest](https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-weekly.json)
-- [The Academic Layer](https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-syllabus.json)
-- [Social thought since 2010](https://raw.githubusercontent.com/Kostazk/reading-lists/main/social-thought.json)
-- [All three feeds, as OPML](https://raw.githubusercontent.com/Kostazk/reading-lists/main/feeds.opml)
+- [AI thinking: weekly digest](https://kostazk.github.io/reading-lists/ai-weekly.json)
+- [The Academic Layer](https://kostazk.github.io/reading-lists/ai-syllabus.json)
+- [Social thought since 2010](https://kostazk.github.io/reading-lists/social-thought.json)
+- [All three feeds, as OPML](https://kostazk.github.io/reading-lists/feeds.opml)

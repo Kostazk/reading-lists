@@ -1,0 +1,1862 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "The Academic Layer",
+  "home_page_url": "https://github.com/Kostazk/reading-lists/blob/main/syllabus.md",
+  "feed_url": "https://raw.githubusercontent.com/Kostazk/reading-lists/main/ai-syllabus.json",
+  "description": "Thinking about AI, a reading syllabus: the background reading, in units.",
+  "language": "en",
+  "_anagnost": {
+    "about": "Sections and reading details for the Anagnost app",
+    "sections": [
+      {
+        "id": "unit-1",
+        "title": "Unit 1: Opening salvos, 2021–2023",
+        "note": "The first wave of critique set the terms the debate still argues over: are these systems mere statistics, a compressed copy of the web, or a mystification of human labour?"
+      },
+      {
+        "id": "unit-2",
+        "title": "Unit 2: What are these systems? Mind, language, meaning",
+        "note": "Philosophers of mind and language moved from \"parrot or person?\" to sharper questions: do the words refer, do the systems have beliefs, and how should we even talk about them?"
+      },
+      {
+        "id": "unit-3",
+        "title": "Unit 3: Consciousness and moral status",
+        "note": "Whether AI could be conscious is now a serious scientific debate, split mainly between computational functionalists and biological naturalists."
+      },
+      {
+        "id": "unit-4",
+        "title": "Unit 4: AI as a cultural and social technology",
+        "note": "The main alternative to the \"is it a mind?\" frame: large models are like writing, print, markets and bureaucracies, technologies that gather and reorganise what humans know."
+      },
+      {
+        "id": "unit-5",
+        "title": "Unit 5: Power and political economy",
+        "note": "Who builds AI, who gains from it, and whether a different, more democratic path was ever possible."
+      },
+      {
+        "id": "unit-6",
+        "title": "Unit 6: How big, how fast — trajectories and risk",
+        "note": "The defining split is between AI as a \"normal\" technology like electricity and AI as a break in history. Read the first two side by side, then the joint piece where their authors found common ground."
+      },
+      {
+        "id": "interlude",
+        "title": "Interlude: The 2026 viral wave",
+        "note": "Early 2026 brought three pieces that reached far beyond the usual AI readership, moving markets and dinner-table talk alike. They matter as much for what their reception shows as for their arguments, so each is paired with a strong reply."
+      },
+      {
+        "id": "unit-7",
+        "title": "Unit 7: Culture, education and the life of the mind",
+        "note": "What AI does to art, writing, the university and thinking itself, plus a sharp critique of the genre these essays have become."
+      },
+      {
+        "id": "unit-8",
+        "title": "Unit 8: Meaning, the good life and religious thought",
+        "note": "If AI can do most of what we do, what is left for us? Philosophers and the Catholic Church have both taken up the question at length."
+      },
+      {
+        "id": "unit-9",
+        "title": "Unit 9: Symposia and special issues",
+        "note": "Collections that put many voices on one question. Two were listed earlier: the Seth BBS collection (Unit 3) and the Boston Review forum (Unit 5)."
+      },
+      {
+        "id": "unit-10",
+        "title": "Unit 10: Measurement, commensuration and alignment — a goal-focused track",
+        "note": "A goal-focused track, not part of the main sequence."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "u41985d91aad1",
+      "url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+      "external_url": "https://dl.acm.org/doi/10.1145/3442188.3445922",
+      "title": "On the Dangers of Stochastic Parrots",
+      "authors": [
+        {
+          "name": "Bender"
+        },
+        {
+          "name": "Gebru"
+        },
+        {
+          "name": "McMillan-Major"
+        },
+        {
+          "name": "Mitchell"
+        }
+      ],
+      "content_text": "Coined \"stochastic parrot\"; the founding critique of scale, bias and cost",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-1",
+        "venue": "FAccT",
+        "published": "2021",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u5e4155cc27c7",
+      "url": "https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web",
+      "external_url": "https://www.newyorker.com/tech/annals-of-technology/chatgpt-is-a-blurry-jpeg-of-the-web",
+      "title": "ChatGPT Is a Blurry JPEG of the Web",
+      "authors": [
+        {
+          "name": "Ted Chiang"
+        }
+      ],
+      "content_text": "The lossy-compression metaphor, still the best short sceptical image",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-1",
+        "venue": "The New Yorker",
+        "published": "Feb 2023",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "ua1a85f5bfbc2",
+      "url": "https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html",
+      "external_url": "https://www.nytimes.com/2023/03/08/opinion/noam-chomsky-chatgpt-ai.html",
+      "title": "The False Promise of ChatGPT",
+      "authors": [
+        {
+          "name": "Noam Chomsky"
+        },
+        {
+          "name": "Ian Roberts"
+        },
+        {
+          "name": "Jeffrey Watumull"
+        }
+      ],
+      "content_text": "The rationalist case: the mind builds explanations, these models only correlate",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-1",
+        "venue": "New York Times",
+        "published": "Mar 2023",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "ue2c4d3be6e6a",
+      "url": "https://www.microsoft.com/en-us/research/publication/there-is-no-a-i/",
+      "external_url": "https://www.microsoft.com/en-us/research/publication/there-is-no-a-i/",
+      "title": "There Is No A.I.",
+      "authors": [
+        {
+          "name": "Jaron Lanier"
+        }
+      ],
+      "content_text": "AI as a mash-up of human work; argues for \"data dignity\"",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-1",
+        "venue": "The New Yorker",
+        "published": "Apr 2023",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "uab8059f2b130",
+      "url": "https://dl.acm.org/doi/10.1145/3624724",
+      "external_url": "https://dl.acm.org/doi/10.1145/3624724",
+      "title": "Talking About Large Language Models",
+      "authors": [
+        {
+          "name": "Murray Shanahan"
+        }
+      ],
+      "content_text": "Short, clear warning against anthropomorphic talk",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "Communications of the ACM",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u84f81d46a7d2",
+      "url": "https://arxiv.org/abs/2401.03910",
+      "external_url": "https://arxiv.org/abs/2401.03910",
+      "title": "A Philosophical Introduction to Language Models, Part I",
+      "authors": [
+        {
+          "name": "Raphaël Millière"
+        },
+        {
+          "name": "Cameron Buckner"
+        }
+      ],
+      "content_text": "The best overview: how LLMs bear on classic debates in mind and language",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "arXiv",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "ue66294efbf80",
+      "url": "https://arxiv.org/abs/2405.03207",
+      "external_url": "https://arxiv.org/abs/2405.03207",
+      "title": "A Philosophical Introduction to Language Models, Part II",
+      "authors": [
+        {
+          "name": "Raphaël Millière"
+        },
+        {
+          "name": "Cameron Buckner"
+        }
+      ],
+      "content_text": "The best overview: how LLMs bear on classic debates in mind and language",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "arXiv",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u3d0732bf7ca9",
+      "url": "https://aclanthology.org/2024.tacl-1.60/",
+      "external_url": "https://aclanthology.org/2024.tacl-1.60/",
+      "title": "Are Language Models More Like Libraries or Like Librarians?",
+      "authors": [
+        {
+          "name": "Harvey Lederman"
+        },
+        {
+          "name": "Kyle Mahowald"
+        }
+      ],
+      "content_text": "Tests the \"cultural technology\" view against new names models coin",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "TACL",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u81fed2a84287",
+      "url": "https://aclanthology.org/2024.cl-3.12/",
+      "external_url": "https://aclanthology.org/2024.cl-3.12/",
+      "title": "Do Language Models' Words Refer?",
+      "authors": [
+        {
+          "name": "Matthew Mandelkern"
+        },
+        {
+          "name": "Tal Linzen"
+        }
+      ],
+      "content_text": "Externalist answer: text with a causal history can be enough for reference",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "Computational Linguistics",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u3eed945bcb1d",
+      "url": "https://link.springer.com/article/10.1007/s10676-024-09775-5",
+      "external_url": "https://link.springer.com/article/10.1007/s10676-024-09775-5",
+      "title": "ChatGPT Is Bullshit",
+      "authors": [
+        {
+          "name": "Michael Townsen Hicks"
+        },
+        {
+          "name": "James Humphries"
+        },
+        {
+          "name": "Joe Slater"
+        }
+      ],
+      "content_text": "Frankfurt's \"bullshit\" as a better word than \"hallucination\"",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "Ethics and Information Technology",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "ua1d1aaa2af87",
+      "url": "https://www.newyorker.com/magazine/2025/11/10/the-case-that-ai-is-thinking",
+      "external_url": "https://www.newyorker.com/magazine/2025/11/10/the-case-that-ai-is-thinking",
+      "title": "The Case That A.I. Is Thinking",
+      "authors": [
+        {
+          "name": "James Somers"
+        }
+      ],
+      "content_text": "The strongest magazine reply to the sceptics, via neuroscience",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-2",
+        "venue": "The New Yorker",
+        "published": "Nov 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "udf0a56b085d9",
+      "url": "https://www.bostonreview.net/articles/could-a-large-language-model-be-conscious/",
+      "external_url": "https://www.bostonreview.net/articles/could-a-large-language-model-be-conscious/",
+      "title": "Could a Large Language Model Be Conscious?",
+      "authors": [
+        {
+          "name": "David Chalmers"
+        }
+      ],
+      "content_text": "The evidence for and against, set out by the field's leading philosopher",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-3",
+        "venue": "Boston Review",
+        "published": "2023",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "uffe978889a5b",
+      "url": "https://arxiv.org/abs/2308.08708",
+      "external_url": "https://arxiv.org/abs/2308.08708",
+      "title": "Consciousness in Artificial Intelligence",
+      "authors": [
+        {
+          "name": "Patrick Butlin"
+        },
+        {
+          "name": "Robert Long"
+        },
+        {
+          "name": "et al."
+        }
+      ],
+      "content_text": "Derives \"indicator properties\" from theories of consciousness and checks AI systems against them",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-3",
+        "venue": "arXiv",
+        "published": "2023",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u246d353f82b3",
+      "url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A",
+      "external_url": "https://www.cambridge.org/core/journals/behavioral-and-brain-sciences/article/conscious-artificial-intelligence-and-biological-naturalism/C9912A5BE9D806012E3C8B3AF612E39A",
+      "title": "Conscious Artificial Intelligence and Biological Naturalism",
+      "authors": [
+        {
+          "name": "Anil Seth"
+        }
+      ],
+      "content_text": "The case that consciousness needs life, with the whole field answering",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-3",
+        "venue": "Behavioral and Brain Sciences",
+        "published": "2025–26",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "ua181f52ce8b6",
+      "url": "https://philpapers.org/rec/BIRACA-4",
+      "external_url": "https://philpapers.org/rec/BIRACA-4",
+      "title": "AI Consciousness: A Centrist Manifesto",
+      "authors": [
+        {
+          "name": "Jonathan Birch"
+        }
+      ],
+      "content_text": "Two risks at once: users wrongly seeing minds, and real alien minds being missed",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-3",
+        "venue": "PhilArchive",
+        "published": "2025–26",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u8245d3c5f906",
+      "url": "https://www.newyorker.com/magazine/2026/02/16/what-is-claude-anthropic-doesnt-know-either",
+      "external_url": "https://www.newyorker.com/magazine/2026/02/16/what-is-claude-anthropic-doesnt-know-either",
+      "title": "What Is Claude? Anthropic Doesn't Know, Either",
+      "authors": [
+        {
+          "name": "Gideon Lewis-Kraus"
+        }
+      ],
+      "content_text": "Long reported piece on how a lab studies its own model's \"mind\"",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-3",
+        "venue": "The New Yorker",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "uc0fa925cd025",
+      "url": "https://www.psychologicalscience.org/journals/perspectives/17456916231201401/",
+      "external_url": "https://www.psychologicalscience.org/journals/perspectives/17456916231201401/",
+      "title": "Transmission Versus Truth, Imitation Versus Innovation",
+      "authors": [
+        {
+          "name": "Eunice Yiu"
+        },
+        {
+          "name": "Eliza Kosoy"
+        },
+        {
+          "name": "Alison Gopnik"
+        }
+      ],
+      "content_text": "Origin of the \"cultural technology\" view, tested against what children can do",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "Perspectives on Psychological Science",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u78e91a35474d",
+      "url": "https://doi.org/10.1126/science.adt9819",
+      "external_url": "https://doi.org/10.1126/science.adt9819",
+      "title": "Large AI Models Are Cultural and Social Technologies",
+      "authors": [
+        {
+          "name": "Henry Farrell"
+        },
+        {
+          "name": "Alison Gopnik"
+        },
+        {
+          "name": "Cosma Shalizi"
+        },
+        {
+          "name": "James Evans"
+        }
+      ],
+      "content_text": "The short manifesto for this view (free author version)",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "Science",
+        "published": "2025",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "uc11dd0cc1579",
+      "url": "https://knightcolumbia.org/content/ai-as-social-technology",
+      "external_url": "https://knightcolumbia.org/content/ai-as-social-technology",
+      "title": "AI as Social Technology",
+      "authors": [
+        {
+          "name": "Henry Farrell"
+        },
+        {
+          "name": "Cosma Shalizi"
+        }
+      ],
+      "content_text": "The long version: AI's lossy simplifications and who bears their costs",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "Knight First Amendment Institute",
+        "published": "May 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u6e7566c426c7",
+      "url": "https://www.amacad.org/publication/daedalus/field-theory-ai-social-science-question-object-tool",
+      "external_url": "https://www.amacad.org/publication/daedalus/field-theory-ai-social-science-question-object-tool",
+      "title": "Field Theory: AI as Social Science Question, Object & Tool",
+      "authors": [
+        {
+          "name": "Alondra Nelson"
+        }
+      ],
+      "content_text": "A programme statement for the social sciences, drawing on classic theory",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "Dædalus",
+        "published": "2026",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u7c265db0b8dd",
+      "url": "https://sociologica.unibo.it/article/view/23907",
+      "external_url": "https://sociologica.unibo.it/article/view/23907",
+      "title": "A Sociological Eye on AI",
+      "authors": [
+        {
+          "name": "Marco Solaroli"
+        },
+        {
+          "name": "Emma Garzonio"
+        }
+      ],
+      "content_text": "Map of the 2024–26 sociology of AI: key concepts and tensions",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "Sociologica",
+        "published": "2026",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u0f7d11bc1960",
+      "url": "https://doi.org/10.7551/mitpress/14189.001.0001",
+      "external_url": "https://doi.org/10.7551/mitpress/14189.001.0001",
+      "title": "Artificial Communication",
+      "authors": [
+        {
+          "name": "Elena Esposito"
+        }
+      ],
+      "content_text": "Machines matter for communication, not intelligence; open access",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "MIT Press",
+        "published": "2022",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u8be79c0210f4",
+      "url": "https://www.kieranhealy.org/publications/tos",
+      "external_url": "https://www.kieranhealy.org/publications/tos",
+      "title": "The Ordinal Society",
+      "authors": [
+        {
+          "name": "Marion Fourcade"
+        },
+        {
+          "name": "Kieran Healy"
+        }
+      ],
+      "content_text": "Social theory of a society that ranks everyone through data",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-4",
+        "venue": "Harvard University Press",
+        "published": "2024",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "ubec1ddb26fdf",
+      "url": "https://www.newyorker.com/science/annals-of-artificial-intelligence/will-ai-become-the-new-mckinsey",
+      "external_url": "https://www.newyorker.com/science/annals-of-artificial-intelligence/will-ai-become-the-new-mckinsey",
+      "title": "Will A.I. Become the New McKinsey?",
+      "authors": [
+        {
+          "name": "Ted Chiang"
+        }
+      ],
+      "content_text": "AI as a tool that lets capital dodge responsibility",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "The New Yorker",
+        "published": "May 2023",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u831641467409",
+      "url": "https://bostonreview.net/forum/the-ai-we-deserve",
+      "external_url": "https://bostonreview.net/forum/the-ai-we-deserve",
+      "title": "The AI We Deserve",
+      "authors": [
+        {
+          "name": "Evgeny Morozov"
+        }
+      ],
+      "content_text": "A forum: AI's Cold War origins and the road not taken, answered by Eno, Tang, Winograd, Schneier and others",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "Boston Review",
+        "published": "2024",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "uef7634b39b96",
+      "url": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/?lens=publicaffairs",
+      "external_url": "https://www.hachettebookgroup.com/titles/daron-acemoglu/power-and-progress/9781541702547/?lens=publicaffairs",
+      "title": "Power and Progress",
+      "authors": [
+        {
+          "name": "Daron Acemoglu"
+        },
+        {
+          "name": "Simon Johnson"
+        }
+      ],
+      "content_text": "A thousand years of evidence that technology's gains are not shared automatically",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "PublicAffairs",
+        "published": "2023",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u67e5c2a0002b",
+      "url": "https://www.penguin.co.uk/books/460331/empire-of-ai-by-hao-karen/9780241678923",
+      "external_url": "https://www.penguin.co.uk/books/460331/empire-of-ai-by-hao-karen/9780241678923",
+      "title": "Empire of AI",
+      "authors": [
+        {
+          "name": "Karen Hao"
+        }
+      ],
+      "content_text": "Reported history of OpenAI, with the industry read as a new empire",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "Penguin Press",
+        "published": "2025",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u35ddd2de6dd0",
+      "url": "https://www.amacad.org/publication/daedalus/artifacts-politics",
+      "external_url": "https://www.amacad.org/publication/daedalus/artifacts-politics",
+      "title": "Do Artifacts Have Politics?",
+      "authors": [
+        {
+          "name": "Langdon Winner"
+        }
+      ],
+      "content_text": "The classic case that technologies can carry political arrangements within them; open access",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "Dædalus",
+        "published": "1980",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u706d81193deb",
+      "url": "https://www.aeaweb.org/doi/10.1257/jep.33.2.3",
+      "external_url": "https://www.aeaweb.org/doi/10.1257/jep.33.2.3",
+      "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+      "authors": [
+        {
+          "name": "Daron Acemoglu"
+        },
+        {
+          "name": "Pascual Restrepo"
+        }
+      ],
+      "content_text": "The economists’ framework: automation cuts labour’s share unless new tasks arise to offset it",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "Journal of Economic Perspectives 33(2)",
+        "published": "2019",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u87afacf15348",
+      "url": "https://yalebooks.yale.edu/9780300264630/atlas-of-ai",
+      "external_url": "https://yalebooks.yale.edu/9780300264630/atlas-of-ai",
+      "title": "Atlas of AI",
+      "authors": [
+        {
+          "name": "Kate Crawford"
+        }
+      ],
+      "content_text": "AI as an extractive industry, traced through minerals, low-paid labour and data",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "Yale University Press",
+        "published": "2021",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u150a3b5d93d5",
+      "url": "https://versobooks.com/products/735-the-eye-of-the-master",
+      "external_url": "https://versobooks.com/products/735-the-eye-of-the-master",
+      "title": "The Eye of the Master: A Social History of Artificial Intelligence",
+      "authors": [
+        {
+          "name": "Matteo Pasquinelli"
+        }
+      ],
+      "content_text": "A labour theory of automation, from Babbage’s engines to machine learning",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-5",
+        "venue": "Verso",
+        "published": "2023",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "uf5a0abe7b5f5",
+      "url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+      "external_url": "https://knightcolumbia.org/content/ai-as-normal-technology",
+      "title": "AI as Normal Technology",
+      "authors": [
+        {
+          "name": "Arvind Narayanan"
+        },
+        {
+          "name": "Sayash Kapoor"
+        }
+      ],
+      "content_text": "Change will be slow and shaped by institutions, like past general-purpose technologies",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "Knight First Amendment Institute",
+        "published": "Apr 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u1a992b0a9ade",
+      "url": "https://ai-2027.com/",
+      "external_url": "https://ai-2027.com/",
+      "title": "AI 2027",
+      "authors": [
+        {
+          "name": "Daniel Kokotajlo"
+        },
+        {
+          "name": "Scott Alexander"
+        },
+        {
+          "name": "et al."
+        }
+      ],
+      "content_text": "Month-by-month scenario of an intelligence explosion, with two endings",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "AI Futures Project",
+        "published": "Apr 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u44f7ba50031e",
+      "url": "https://asteriskmag.substack.com/p/common-ground-between-ai-2027-and",
+      "external_url": "https://asteriskmag.substack.com/p/common-ground-between-ai-2027-and",
+      "title": "Common Ground between AI 2027 & AI as Normal Technology",
+      "authors": [
+        {
+          "name": "Both author teams"
+        }
+      ],
+      "content_text": "Where the two camps actually agree; the quickest way into the debate",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "Asterisk",
+        "published": "Nov 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u55592a23130c",
+      "url": "https://darioamodei.com/machines-of-loving-grace",
+      "external_url": "https://darioamodei.com/machines-of-loving-grace",
+      "title": "Machines of Loving Grace",
+      "authors": [
+        {
+          "name": "Dario Amodei"
+        }
+      ],
+      "content_text": "A lab leader's case for the upside, then for the risks",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "Personal essays",
+        "published": "2024",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u3342fe125f45",
+      "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+      "external_url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+      "title": "The Adolescence of Technology",
+      "authors": [
+        {
+          "name": "Dario Amodei"
+        }
+      ],
+      "content_text": "A lab leader's case for the upside, then for the risks",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "Personal essays",
+        "published": "Jan 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u165f4e54c9aa",
+      "url": "https://arxiv.org/abs/2501.16946",
+      "external_url": "https://arxiv.org/abs/2501.16946",
+      "title": "Gradual Disempowerment",
+      "authors": [
+        {
+          "name": "Jan Kulveit"
+        },
+        {
+          "name": "Raymond Douglas"
+        },
+        {
+          "name": "et al."
+        }
+      ],
+      "content_text": "Humans losing control slowly, through markets, culture and states, with no takeover",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "arXiv / ICML",
+        "published": "2025",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u0aeecef6be2a",
+      "url": "https://philarchive.org/rec/KASTTO-9",
+      "external_url": "https://philarchive.org/rec/KASTTO-9",
+      "title": "Two Types of AI Existential Risk: Decisive and Accumulative",
+      "authors": [
+        {
+          "name": "Atoosa Kasirzadeh"
+        }
+      ],
+      "content_text": "Sudden catastrophe versus slow, compounding erosion",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-6",
+        "venue": "Philosophical Studies",
+        "published": "2025",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "uc39f444fa069",
+      "url": "https://shumer.dev/something-big-is-happening",
+      "external_url": "https://shumer.dev/something-big-is-happening",
+      "title": "Something Big Is Happening",
+      "authors": [
+        {
+          "name": "Matt Shumer"
+        }
+      ],
+      "content_text": "A founder's urgent letter to non-technical friends comparing this moment to February 2020; reportedly read more than 80 million times",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "Personal blog and X",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u2a476c163dda",
+      "url": "https://web.archive.org/web/20260215224631/https://www.aricolaprete.com/2026/02/something-big-is-not-happening.html",
+      "external_url": "https://web.archive.org/web/20260215224631/https://www.aricolaprete.com/2026/02/something-big-is-not-happening.html",
+      "title": "Something Big Is Not Happening",
+      "authors": [
+        {
+          "name": "Ari Colaprete"
+        }
+      ],
+      "content_text": "Reply to Shumer, arguing his essay is testimony rather than evidence",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "Personal blog",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "ucfa7e5fd7c43",
+      "url": "https://www.citriniresearch.com/p/2028gic",
+      "external_url": "https://www.citriniresearch.com/p/2028gic",
+      "title": "The 2028 Global Intelligence Crisis",
+      "authors": [
+        {
+          "name": "Citrini Research"
+        },
+        {
+          "name": "Alap Shah"
+        }
+      ],
+      "content_text": "A fictional memo from 2028 in which AI's success sets off a white-collar recession; blamed for a stock-market dip",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "Substack",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u345215298e4d",
+      "url": "https://thezvi.substack.com/p/citrinis-scenario-is-a-great-but",
+      "external_url": "https://thezvi.substack.com/p/citrinis-scenario-is-a-great-but",
+      "title": "Citrini's Scenario Is a Great but Deeply Flawed Thought Experiment",
+      "authors": [
+        {
+          "name": "Zvi Mowshowitz"
+        }
+      ],
+      "content_text": "Two economic rebuttals: where the scenario's logic breaks, and why cheaper goods also help workers",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "Substack",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u126310f8ff5f",
+      "url": "https://www.joshbarro.com/p/good-things-are-good",
+      "external_url": "https://www.joshbarro.com/p/good-things-are-good",
+      "title": "Good Things Are Good",
+      "authors": [
+        {
+          "name": "Josh Barro"
+        }
+      ],
+      "content_text": "Two economic rebuttals: where the scenario's logic breaks, and why cheaper goods also help workers",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "Substack",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u34ef587c4c2d",
+      "url": "https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/",
+      "external_url": "https://harpers.org/archive/2026/03/childs-play-sam-kriss-ai-startup-roy-lee/",
+      "title": "Child's Play",
+      "authors": [
+        {
+          "name": "Sam Kriss"
+        }
+      ],
+      "content_text": "Cover story on San Francisco's young AI founders and \"the end of thinking\"; biting and literary",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "Harper's",
+        "published": "Mar 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u282447a01a1f",
+      "url": "https://www.thealgorithmicbridge.com/p/the-three-best-pieces-of-writing",
+      "external_url": "https://www.thealgorithmicbridge.com/p/the-three-best-pieces-of-writing",
+      "title": "The Three Best Pieces of Writing About AI in 2026",
+      "authors": [
+        {
+          "name": "Alberto Romero"
+        }
+      ],
+      "content_text": "Reads all three together and argues the most viral AI writing works as fiction",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "interlude",
+        "venue": "The Algorithmic Bridge",
+        "published": "Feb 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "ufec5963e6674",
+      "url": "https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art",
+      "external_url": "https://www.newyorker.com/culture/the-weekend-essay/why-ai-isnt-going-to-make-art",
+      "title": "Why A.I. Isn't Going to Make Art",
+      "authors": [
+        {
+          "name": "Ted Chiang"
+        }
+      ],
+      "content_text": "Art as countless small choices, which generation skips",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "The New Yorker",
+        "published": "2024",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "ue4cf5b6c53a9",
+      "url": "https://www.newyorker.com/culture/the-weekend-essay/will-the-humanities-survive-artificial-intelligence",
+      "external_url": "https://www.newyorker.com/culture/the-weekend-essay/will-the-humanities-survive-artificial-intelligence",
+      "title": "Will the Humanities Survive Artificial Intelligence?",
+      "authors": [
+        {
+          "name": "D. Graham Burnett"
+        }
+      ],
+      "content_text": "A historian finds AI a provocation that sends the humanities back to their core",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "The New Yorker",
+        "published": "Apr 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u6ae772a0eee2",
+      "url": "https://www.newyorker.com/magazine/2025/07/07/the-end-of-the-english-paper",
+      "external_url": "https://www.newyorker.com/magazine/2025/07/07/the-end-of-the-english-paper",
+      "title": "What Happens After A.I. Destroys College Writing?",
+      "authors": [
+        {
+          "name": "Hua Hsu"
+        }
+      ],
+      "content_text": "Students and teachers on what college is for once essays can be generated",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "The New Yorker",
+        "published": "Jul 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u9ae1b48047fd",
+      "url": "https://www.newyorker.com/culture/infinite-scroll/ai-is-homogenizing-our-thoughts",
+      "external_url": "https://www.newyorker.com/culture/infinite-scroll/ai-is-homogenizing-our-thoughts",
+      "title": "A.I. Is Homogenizing Our Thoughts",
+      "authors": [
+        {
+          "name": "Kyle Chayka"
+        }
+      ],
+      "content_text": "Evidence that AI-assisted writing converges on the same ideas and styles",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "The New Yorker",
+        "published": "2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u202b8bdc58db",
+      "url": "https://www.truthdig.com/articles/large-language-muddle/",
+      "external_url": "https://www.truthdig.com/articles/large-language-muddle/",
+      "title": "Large Language Muddle",
+      "authors": [
+        {
+          "name": "n+1 editors"
+        }
+      ],
+      "content_text": "Critique of the \"AI-and-I\" essay genre that the pieces above belong to",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "n+1 (via Truthdig)",
+        "published": "2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u95509f21079f",
+      "url": "https://yaschamounk.substack.com/p/the-peculiar-persistence-of-the-ai",
+      "external_url": "https://yaschamounk.substack.com/p/the-peculiar-persistence-of-the-ai",
+      "title": "The Peculiar Persistence of the AI Denialists",
+      "authors": [
+        {
+          "name": "Yascha Mounk"
+        }
+      ],
+      "content_text": "A live dispute over whether refusing AI is principled or denial, prompted by a Jia Tolentino essay",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "Substack",
+        "published": "2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "ucad0b4a1d6d9",
+      "url": "https://freddiedeboer.substack.com/p/the-rage-of-the-ai-guy",
+      "external_url": "https://freddiedeboer.substack.com/p/the-rage-of-the-ai-guy",
+      "title": "The Rage of the AI Guy",
+      "authors": [
+        {
+          "name": "Freddie deBoer"
+        }
+      ],
+      "content_text": "A live dispute over whether refusing AI is principled or denial, prompted by a Jia Tolentino essay",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "Substack",
+        "published": "2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u1c7e092221a8",
+      "url": "https://doi.org/10.1126/sciadv.adn5290",
+      "external_url": "https://doi.org/10.1126/sciadv.adn5290",
+      "title": "Generative AI Enhances Individual Creativity but Reduces the Collective Diversity of Novel Content",
+      "authors": [
+        {
+          "name": "Anil R. Doshi"
+        },
+        {
+          "name": "Oliver P. Hauser"
+        }
+      ],
+      "content_text": "Experiment on short stories: each writer gains, but the stories grow more alike",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "Science Advances 10(28)",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u50a4ed30bcd6",
+      "url": "https://doi.org/10.1080/17439884.2025.2518258",
+      "external_url": "https://doi.org/10.1080/17439884.2025.2518258",
+      "title": "Generative Artificial Intelligence in Education: (What) Are We Thinking?",
+      "authors": [
+        {
+          "name": "Cristina Costa"
+        },
+        {
+          "name": "Mark Murphy"
+        }
+      ],
+      "content_text": "Uses Arendt on thoughtlessness and Freire’s pedagogy to ask what happens to thinking",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "Learning, Media and Technology",
+        "published": "2025",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u22278f0ed432",
+      "url": "https://www.dukeupress.edu/critical-ai-a-field-in-formation",
+      "external_url": "https://www.dukeupress.edu/critical-ai-a-field-in-formation",
+      "title": "Critical AI: A Field in Formation",
+      "authors": [
+        {
+          "name": "Rita Raley"
+        },
+        {
+          "name": "Jennifer Rhee"
+        }
+      ],
+      "content_text": "Special issue mapping how literary and humanities scholars study AI; start with the introduction",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-7",
+        "venue": "American Literature 95(2)",
+        "published": "2023",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "uf1da257c40d1",
+      "url": "https://scottaaronson.blog/?p=9030",
+      "external_url": "https://scottaaronson.blog/?p=9030",
+      "title": "ChatGPT and the Meaning of Life",
+      "authors": [
+        {
+          "name": "Harvey Lederman"
+        }
+      ],
+      "content_text": "A philosopher's honest dread about purpose in a world where AI does everything better",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Shtetl-Optimized (republished by UT Austin, 2026)",
+        "published": "2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u5c9047687c52",
+      "url": "https://nickbostrom.com/deep-utopia/2024-03-18",
+      "external_url": "https://nickbostrom.com/deep-utopia/2024-03-18",
+      "title": "Deep Utopia",
+      "authors": [
+        {
+          "name": "Nick Bostrom"
+        }
+      ],
+      "content_text": "Meaning in a \"post-instrumental\" world, told as lectures and fables",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Ideapress",
+        "published": "2024",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "uc09a037d0db2",
+      "url": "https://www.harvard.com/book/9780197759066",
+      "external_url": "https://www.harvard.com/book/9780197759066",
+      "title": "The AI Mirror",
+      "authors": [
+        {
+          "name": "Shannon Vallor"
+        }
+      ],
+      "content_text": "AI as a mirror of our past that can stall moral growth; a virtue-ethics response",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Oxford University Press",
+        "published": "2024",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u15139f3d6660",
+      "url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+      "external_url": "https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20250128_antiqua-et-nova_en.html",
+      "title": "Antiqua et Nova",
+      "authors": [
+        {
+          "name": "Vatican Dicasteries for the Doctrine of the Faith and for Culture and Education"
+        }
+      ],
+      "content_text": "Catholic thought on human against artificial intelligence",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Holy See",
+        "published": "Jan 2025",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "uad032a36cdca",
+      "url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/05/25/260525e.html",
+      "external_url": "https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2026/05/25/260525e.html",
+      "title": "Magnifica Humanitas",
+      "authors": [
+        {
+          "name": "Pope Leo XIV"
+        }
+      ],
+      "content_text": "Successor to Rerum Novarum; calls for AI to be \"disarmed\" and its power shared",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Encyclical",
+        "published": "May 2026",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u77e522da93c5",
+      "url": "https://doi.org/10.1007/s10551-023-05339-7",
+      "external_url": "https://doi.org/10.1007/s10551-023-05339-7",
+      "title": "The Ethical Implications of Artificial Intelligence (AI) For Meaningful Work",
+      "authors": [
+        {
+          "name": "Sarah Bankins"
+        },
+        {
+          "name": "Paul Formosa"
+        }
+      ],
+      "content_text": "Whether work keeps its meaning depends on how AI is used: replacing, tending or amplifying",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Journal of Business Ethics 185",
+        "published": "2023",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "uca85e4cb7372",
+      "url": "https://doi.org/10.1007/s10551-025-06007-8",
+      "external_url": "https://doi.org/10.1007/s10551-025-06007-8",
+      "title": "Self-Esteem and Technological Unemployment: Should We Halt AI to Protect Meaningful Work?",
+      "authors": [
+        {
+          "name": "Carlo Ludovico Cordasco"
+        },
+        {
+          "name": "Carissa Véliz"
+        }
+      ],
+      "content_text": "Argues that halting AI would not save self-esteem, and looks to play and excellence instead",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Journal of Business Ethics 202",
+        "published": "2025",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u2eb7558f204b",
+      "url": "https://www.degruyterbrill.com/document/doi/10.4159/9780674242203/html",
+      "external_url": "https://www.degruyterbrill.com/document/doi/10.4159/9780674242203/html",
+      "title": "Automation and Utopia",
+      "authors": [
+        {
+          "name": "John Danaher"
+        }
+      ],
+      "content_text": "Welcomes the end of work, but warns that automating the rest of life threatens meaning",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-8",
+        "venue": "Harvard University Press",
+        "published": "2019",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u588d21f10522",
+      "url": "https://journals.ub.uni-koeln.de/index.php/phidi/issue/view/622",
+      "external_url": "https://journals.ub.uni-koeln.de/index.php/phidi/issue/view/622",
+      "title": "LLMs and the Patterns of Human Language Use",
+      "authors": [
+        {
+          "name": "Esposito"
+        },
+        {
+          "name": "Krämer"
+        },
+        {
+          "name": "Gunkel"
+        },
+        {
+          "name": "Fazi"
+        },
+        {
+          "name": "et al."
+        }
+      ],
+      "content_text": "Continental and media-theory side; open access",
+      "_anagnost": {
+        "section": "unit-9",
+        "venue": "Philosophy & Digitality",
+        "published": "2025"
+      }
+    },
+    {
+      "id": "uea1c44002d4a",
+      "url": "https://human-ist.unifr.ch/sais/en/news/all-news/33687/next",
+      "external_url": "https://human-ist.unifr.ch/sais/en/news/all-news/33687/next",
+      "title": "AI controversies special issue",
+      "authors": [
+        {
+          "name": "Marres"
+        },
+        {
+          "name": "Katzenbach"
+        },
+        {
+          "name": "Munk"
+        },
+        {
+          "name": "Jobin"
+        }
+      ],
+      "content_text": "AI as a social and political controversy, from STS",
+      "_anagnost": {
+        "section": "unit-9",
+        "venue": "Big Data & Society",
+        "published": "2025"
+      }
+    },
+    {
+      "id": "ueac1a2c5a4f9",
+      "url": "https://sociologica.unibo.it/article/view/20378",
+      "external_url": "https://sociologica.unibo.it/article/view/20378",
+      "title": "Generative AI for Social Research",
+      "content_text": "How social scientists are repurposing generative AI as a research tool",
+      "_anagnost": {
+        "section": "unit-9",
+        "venue": "Sociologica",
+        "published": "2024–25"
+      }
+    },
+    {
+      "id": "u4f77505694b6",
+      "url": "https://www.amacad.org/daedalus/ai-science-what-is-the-future-of-discovery",
+      "external_url": "https://www.amacad.org/daedalus/ai-science-what-is-the-future-of-discovery",
+      "title": "AI & Science: What Is the Future of Discovery?",
+      "content_text": "33 contributors on AI and knowledge; open access",
+      "_anagnost": {
+        "section": "unit-9",
+        "venue": "Dædalus",
+        "published": "2026"
+      }
+    },
+    {
+      "id": "uf95a5429052a",
+      "url": "https://www.amacad.org/daedalus/artful-intelligence-how-does-fiction-imagine-ai",
+      "external_url": "https://www.amacad.org/daedalus/artful-intelligence-how-does-fiction-imagine-ai",
+      "title": "Artful Intelligence: How Does Fiction Imagine AI?",
+      "content_text": "Eight fiction writers imagine life with AI",
+      "_anagnost": {
+        "section": "unit-9",
+        "venue": "Dædalus",
+        "published": "Fall 2026"
+      }
+    },
+    {
+      "id": "u1accfe8d941b",
+      "url": "https://link.springer.com/collections/hbhigbabhd",
+      "external_url": "https://link.springer.com/collections/hbhigbabhd",
+      "title": "The Philosophy of Generative AI: Perspectives from East and West",
+      "content_text": "Epistemology and philosophy of science across traditions",
+      "_anagnost": {
+        "section": "unit-9",
+        "venue": "Synthese",
+        "published": "Expected Nov 2026"
+      }
+    },
+    {
+      "id": "u03a8697a43fa",
+      "url": "https://doi.org/10.1145/3442188.3445901",
+      "external_url": "https://doi.org/10.1145/3442188.3445901",
+      "title": "Measurement and Fairness",
+      "authors": [
+        {
+          "name": "Abigail Z. Jacobs"
+        },
+        {
+          "name": "Hanna Wallach"
+        }
+      ],
+      "content_text": "The bridge paper: treats fairness claims as measurement claims and imports construct validity into machine learning",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "FAccT",
+        "published": "2021",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u34364cfdfcbe",
+      "url": "https://arxiv.org/abs/2111.15366",
+      "external_url": "https://arxiv.org/abs/2111.15366",
+      "title": "AI and the Everything in the Whole Wide World Benchmark",
+      "authors": [
+        {
+          "name": "Inioluwa Deborah Raji"
+        },
+        {
+          "name": "Emily M. Bender"
+        },
+        {
+          "name": "Amandalynne Paullada"
+        },
+        {
+          "name": "Emily Denton"
+        },
+        {
+          "name": "Alex Hanna"
+        }
+      ],
+      "content_text": "Why general-capability benchmarks cannot license the general claims made from them",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "NeurIPS Datasets and Benchmarks",
+        "published": "2021",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u093c9a3c5d64",
+      "url": "https://doi.org/10.1037/0003-066X.50.9.741",
+      "external_url": "https://doi.org/10.1037/0003-066X.50.9.741",
+      "title": "Validity of Psychological Assessment",
+      "authors": [
+        {
+          "name": "Samuel Messick"
+        }
+      ],
+      "content_text": "The source account of construct validity; the field that had this argument first",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "American Psychologist 50(9)",
+        "published": "1995",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u397a23943c70",
+      "url": "https://en.wikipedia.org/wiki/Measuring_the_Mind",
+      "external_url": "https://en.wikipedia.org/wiki/Measuring_the_Mind",
+      "title": "Measuring the Mind: Conceptual Issues in Contemporary Psychometrics",
+      "authors": [
+        {
+          "name": "Denny Borsboom"
+        }
+      ],
+      "content_text": "What a test score is and is not, argued philosophically",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "Cambridge University Press",
+        "published": "2005",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "u72dc80d1380d",
+      "url": "https://doi.org/10.1146/annurev.soc.24.1.313",
+      "external_url": "https://doi.org/10.1146/annurev.soc.24.1.313",
+      "title": "Commensuration as a Social Process",
+      "authors": [
+        {
+          "name": "Wendy Nelson Espeland"
+        },
+        {
+          "name": "Mitchell L. Stevens"
+        }
+      ],
+      "content_text": "How qualitatively different things get rendered on one metric, and what the transformation destroys",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "Annual Review of Sociology 24",
+        "published": "1998",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u4eca8da03e88",
+      "url": "https://diversityreadinglist.org/?p=1674",
+      "external_url": "https://diversityreadinglist.org/?p=1674",
+      "title": "Value in Ethics and Economics",
+      "authors": [
+        {
+          "name": "Elizabeth Anderson"
+        }
+      ],
+      "content_text": "Pluralist account of value against the assumption that goods share a common measure",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "Harvard University Press",
+        "published": "1993",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "ub2250634dde5",
+      "url": "https://philpapers.org/rec/CHAIIA-14",
+      "external_url": "https://philpapers.org/rec/CHAIIA-14",
+      "title": "Incommensurability, Incomparability, and Practical Reason",
+      "authors": [
+        {
+          "name": "Ruth Chang"
+        }
+      ],
+      "content_text": "The analytic literature on whether values can be ranked on one scale",
+      "tags": [
+        "Book"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "Harvard University Press",
+        "published": "1997",
+        "label": "Book"
+      }
+    },
+    {
+      "id": "ufc476a355f12",
+      "url": "https://doi.org/10.1007/s11023-020-09539-2",
+      "external_url": "https://doi.org/10.1007/s11023-020-09539-2",
+      "title": "Artificial Intelligence, Values, and Alignment",
+      "authors": [
+        {
+          "name": "Iason Gabriel"
+        }
+      ],
+      "content_text": "The canonical statement of what aligning to \"human values\" could mean; sets the terms everything else uses",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "Minds and Machines 30(3)",
+        "published": "2020",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "uf5a36e450f84",
+      "url": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "external_url": "https://deepmind.google/discover/blog/specification-gaming-the-flip-side-of-ai-ingenuity/",
+      "title": "Specification Gaming: The Flip Side of AI Ingenuity",
+      "authors": [
+        {
+          "name": "Victoria Krakovna"
+        },
+        {
+          "name": "et al."
+        }
+      ],
+      "content_text": "Catalogue of objectives satisfied and intentions missed; the concrete form of the commensuration problem",
+      "tags": [
+        "Essay"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "DeepMind blog",
+        "published": "Apr 2020",
+        "label": "Essay"
+      }
+    },
+    {
+      "id": "u6a9a76b972de",
+      "url": "https://proceedings.mlr.press/v235/sorensen24a.html",
+      "external_url": "https://proceedings.mlr.press/v235/sorensen24a.html",
+      "title": "Position: A Roadmap to Pluralistic Alignment",
+      "authors": [
+        {
+          "name": "Taylor Sorensen"
+        },
+        {
+          "name": "et al."
+        }
+      ],
+      "content_text": "Current attempt to align to plural rather than aggregated values",
+      "tags": [
+        "Academic"
+      ],
+      "_anagnost": {
+        "section": "unit-10",
+        "venue": "ICML (PMLR 235)",
+        "published": "2024",
+        "label": "Academic"
+      }
+    },
+    {
+      "id": "u39030984a5a2",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "external_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "title": "Regulation (EU) 2024/1689, the AI Act",
+      "content_text": "Article 6, Articles 9–15, Article 43, and Annexes III and IV. Amended by Regulation (EU) 2026/1744; consolidated text as of 27 July 2026.",
+      "_anagnost": {
+        "section": "unit-10"
+      }
+    },
+    {
+      "id": "ubfd8825f3121",
+      "url": "https://www.cencenelec.eu/news-events/news/2025/brief-news/2025-10-23/",
+      "external_url": "https://www.cencenelec.eu/news-events/news/2025/brief-news/2025-10-23/",
+      "title": "Standardisation request M/593",
+      "content_text": "(Implementing Decision C(2023)3215), as amended by M/613.",
+      "_anagnost": {
+        "section": "unit-10"
+      }
+    },
+    {
+      "id": "uc7da49d371f0",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+      "external_url": "https://digital-strategy.ec.europa.eu/en/library/first-harmonised-standard-supporting-ai-act-published-official-journal",
+      "title": "EN 18286:2026, Artificial intelligence — Quality management system for EU AI Act regulatory purposes",
+      "content_text": "the first AI Act harmonised standard, referenced in the Official Journal on 14 October 2026 through Implementing Decision (EU) 2026/2274.",
+      "_anagnost": {
+        "section": "unit-10"
+      }
+    }
+  ]
+}

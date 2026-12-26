@@ -1,0 +1,1508 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Social thought since 2010",
+  "home_page_url": "https://github.com/Kostazk/reading-lists/blob/main/social-thought-map.md",
+  "feed_url": "https://raw.githubusercontent.com/Kostazk/reading-lists/main/social-thought.json",
+  "description": "The works that have become reference points, with a short way in to each, and what has newly become essential.",
+  "language": "en",
+  "_anagnost": {
+    "about": "Sections and reading details for the Anagnost app",
+    "sections": [
+      {
+        "id": "value-dialectic-and-critical-theory",
+        "title": "Value, dialectic and critical theory"
+      },
+      {
+        "id": "social-ontology-money-and-philosophy-of-economics",
+        "title": "Social ontology, money and philosophy of economics",
+        "note": "Searle is the foil; Epstein, Guala, Elder-Vass and Lawson are the live alternatives; Desan, Eich and Mehrling are the money literature that rarely meets Marx’s value-form."
+      },
+      {
+        "id": "political-economy-and-the-history-of-capitalism-and-communism",
+        "title": "Political economy and the history of capitalism and communism",
+        "note": "Streeck, Tooze and Slobodian are the shared reference points for how capitalism has worked since the 1970s. Beckert and Kotkin wrote the two large histories that everyone now cites."
+      },
+      {
+        "id": "wider-conversation-sociology-and-social-theory",
+        "title": "Wider conversation: sociology and social theory",
+        "note": "Two kinds of work dominate sociology now: large administrative datasets on inequality, led by Chetty, and grand theories of the present, such as Zuboff’s and Reckwitz’s. Wright is the Marxist sociologist every sociologist still cites."
+      },
+      {
+        "id": "wider-conversation-political-science-and-political-theory",
+        "title": "Wider conversation: political science and political theory",
+        "note": "Pettit, Anderson and Young are the liberal and republican accounts of domination and structural injustice that any Marxist account of impersonal domination has to answer."
+      },
+      {
+        "id": "wider-conversation-economics-including-the-mainstream",
+        "title": "Wider conversation: economics, including the mainstream",
+        "note": "Mainstream economics has moved in three directions you need to know: inequality (Piketty, Milanovic, and Chetty above), institutions (Acemoglu and Robinson) and method (the credibility revolution). Modern Monetary Theory is the heterodox idea that crossed into policy."
+      },
+      {
+        "id": "wider-conversation-history-anthropology-and-archaeology",
+        "title": "Wider conversation: history, anthropology and archaeology"
+      },
+      {
+        "id": "wider-conversation-mind-culture-and-evolution",
+        "title": "Wider conversation: mind, culture and evolution",
+        "note": "Two developments change how social thought can use psychology and evolution: the replication crisis, which discredited a layer of popular findings, and cultural evolution, which made culture, not genes, the main explanation of what is distinctively human."
+      },
+      {
+        "id": "digest-2026-12",
+        "title": "Social thought digest, December 2026",
+        "note": "Marx and value-form theory. There is now a new English Capital. Princeton’s Volume 1 (2024), translated by Paul Reitter and edited with Paul North, is the first English version made from the 1872 edition, the last one Marx revised. The LRB, the TLS, The Nation and Harper’s reviewed it as the new standard text. Ulrich Plass’s open-access essay in Modern Intellectual History is more guarded: he sees it as a companion to Fowkes, not a replacement. Systematic dialectic has also had its critical reckoning. The Hegel Bulletin ran an author-meets-critics on Arthur’s The Spectre of Capital, with Geert Reuten’s assessment (open access) and a sharper critique by Frank Engster and Eric-John Russell. Moseley (on the map) aimed his macro-monetary reading directly at Heinrich in Marx’s Theory of Value in Chapter 1 of Capital: A Critique of Heinrich’s Value-Form Interpretation (2023). In German, Schmetterling lists volume 2 of Heinrich’s biography (covering 1841–45) for 18 December 2026.\n\nDomination. Bruno Leipold’s Citizen Marx (below) extends the republican reading that Roberts began in Marx’s Inferno. Leipold’s Marx is a theorist of freedom from arbitrary power who put democratic politics at the heart of socialism. Søren Mau’s reply pushes back: leave out the theory of value, he argues, and market domination looks like competition rather than the impersonal compulsion of the commodity form.\n\nSocial ontology. Analytic social ontology has turned to power. Åsa Burman’s Nonideal Social Ontology (below) recasts the Searle–Gilbert–Tuomela “standard model” as ideal theory. In its place she puts social power at the centre, some of it hidden from the people it acts on. ISOS followed up with an October 2026 workshop, Can Social Ontology Change the World?.\n\n• Searle (on the map) is now the foil by common consent.\n\n• Burman starts from Guala’s critique of the standard model.\n\nEpstein (on the map) condensed his framework into a short Cambridge Element, Social Ontology (2025), reviewed in NDPR in June 2026. On measurement, Fourcade and Healy’s The Ordinal Society (below) brings commensuration into the sociology of ranking.\n\nCritical theory and political economy. The Frankfurt School’s third generation has turned to work and progress. Honneth’s The Working Sovereign (2024) argues that democratic theory has to start from work, because the conditions of labour decide whether citizens can take part in self-government. In 2026 the Journal of Political Sociology ran an open-access exchange on the book, with Wolfgang Streeck among the critics and a reply from Honneth. Jaeggi followed Critique of Forms of Life (on the map) with Progress and Regression (English edition 2025). She treats progress as an open-ended learning process and regression as a “betrayal of the possible”. Analyse & Kritik gave the book a focus section in 2025 (Terry Pinkard’s essay is open access), and NLR 159 reviewed it. Christophers (on the map) turned his rentier analysis on the energy transition in The Price Is Wrong (2024). His argument is that expected profit, not falling prices, decides whether renewables get built; William Davies reviewed it in the LRB. Beckert’s Capitalism (on the map) made the 2026 Lionel Gelber Prize shortlist.\n\nMainstream economics. Two Nobel prizes moved the mainstream reference points. The 2025 prize went to Joel Mokyr, Philippe Aghion and Peter Howitt for explaining innovation-driven growth. Mokyr’s account of a culture of growth now stands beside Acemoglu and Robinson’s institutions (on the map) as the mainstream answer to why sustained growth began, and as a rival to Brenner-style origin stories. The 2026 prize went to Robert Hall and Michael Woodford for the microeconomic foundations of macroeconomic stabilisation. Woodford’s models run monetary policy through the interest rate and leave the money stock in the background. Along with Kelton and Mehrling (on the map), they are the mainstream monetary theory that readers will hold a monetary theory of value up against."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "s781ed159b9a6",
+      "url": "https://durham-repository.worktribe.com/OutputFile/2745644",
+      "external_url": "https://durham-repository.worktribe.com/OutputFile/2745644",
+      "title": "Marx in the Anthropocene (2023); also Karl Marx’s Ecosocialism (2017)",
+      "authors": [
+        {
+          "name": "Kohei Saito"
+        }
+      ],
+      "content_text": "Using the MEGA natural-science notebooks, Saito reads the late Marx as moving away from productivism towards “degrowth communism”, with metabolic rift at the centre.\n\nEcosocialism won the 2018 Deutscher Memorial Prize; his Japanese follow-up sold about half a million copies; ecological Marxism is now argued in his terms, for or against.\n\nWay in: Camilla Royle, “Marx against techno-optimism”, Contributions to Political Economy (2024)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s7e80033de767",
+      "url": "https://newleftreview.org/issues/II86/articles/nancy-fraser-behind-marx-s-hidden-abode.pdf",
+      "external_url": "https://newleftreview.org/issues/II86/articles/nancy-fraser-behind-marx-s-hidden-abode.pdf",
+      "title": "Cannibal Capitalism (2022); with Rahel Jaeggi, Capitalism: A Conversation in Critical Theory (2018)",
+      "authors": [
+        {
+          "name": "Nancy Fraser"
+        }
+      ],
+      "content_text": "Capitalism is an institutionalised social order, not just an economy: accumulation depends on “hidden abodes” (social reproduction, nature, political power, racialised expropriation) that it consumes.\n\nThe standard current statement of an expanded concept of capitalism; New Left Review 143 (2023) gave it a full critical assessment. It is the main rival to a value-form account of what capitalism is.\n\nWay in: Fraser, “Behind Marx’s Hidden Abode”, NLR 86 (2014)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s21ca2cc0306b",
+      "url": "https://ndpr.nd.edu/news/critique-of-forms-of-life/",
+      "external_url": "https://ndpr.nd.edu/news/critique-of-forms-of-life/",
+      "title": "Critique of Forms of Life",
+      "authors": [
+        {
+          "name": "Rahel Jaeggi"
+        }
+      ],
+      "content_text": "Forms of life, the market included, can be criticised rationally as problem-solving practices that fail or learn when crises expose their contradictions.\n\nReviewed in NDPR, Political Theory and Philosophy in Review; widely treated as the most ambitious recent work of Frankfurt School critical theory.\n\nWay in: Todd Hedrick, NDPR",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "published": "2018; German 2014",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s8075c83db17a",
+      "url": "https://ndpr.nd.edu/news/freedom-s-right-the-social-foundations-of-democratic-life/",
+      "external_url": "https://ndpr.nd.edu/news/freedom-s-right-the-social-foundations-of-democratic-life/",
+      "title": "Freedom’s Right",
+      "authors": [
+        {
+          "name": "Axel Honneth"
+        }
+      ],
+      "content_text": "A Hegelian “normative reconstruction” of modern institutions, including the market, as spheres of social freedom.\n\nThe flagship of third-generation critical theory and the position Jaeggi, Fraser and value-form critics all argue against; reviewed by Pinkard in NDPR and in the Journal of Social Ontology.\n\nWay in: Terry Pinkard, NDPR",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "published": "2014; German 2011",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s8257326b2c03",
+      "url": "https://www.versobooks.com/blogs/news/2632-andreas-malm-seeing-power-as-power-in-the-fossil-economy",
+      "external_url": "https://www.versobooks.com/blogs/news/2632-andreas-malm-seeing-power-as-power-in-the-fossil-economy",
+      "title": "Fossil Capital",
+      "authors": [
+        {
+          "name": "Andreas Malm"
+        }
+      ],
+      "content_text": "Steam replaced water power in British cotton because it let capital control labour in time and space, not because it was cheaper; global warming has its roots in that choice.\n\nDeutscher Memorial Prize; with Saito, the reference point for Marxist accounts of climate change.\n\nWay in: Verso extract: “Seeing power as power in the fossil economy”",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "published": "2016",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s4caa48e3f7fa",
+      "url": "https://www.versobooks.com/blogs/news/3555-mapping-social-reproduction-theory",
+      "external_url": "https://www.versobooks.com/blogs/news/3555-mapping-social-reproduction-theory",
+      "title": "Social Reproduction Theory",
+      "authors": [
+        {
+          "name": "Tithi Bhattacharya"
+        }
+      ],
+      "content_text": "The production of labour power in households, schools and hospitals belongs to capitalism’s totality, so class and oppression have to be theorised together.\n\nThe collection that relaunched Marxist feminism (Vogel, Fraser, McNally, Ferguson); the debate it started is now part of any account of capitalism as a whole.\n\nWay in: Bhattacharya, “Mapping Social Reproduction Theory” (introduction)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "published": "2017",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "sd286448f3544",
+      "url": "https://repub.eur.nl/pub/119527/RePub-119527.pdf",
+      "external_url": "https://repub.eur.nl/pub/119527/RePub-119527.pdf",
+      "title": "Exploitation as Domination",
+      "authors": [
+        {
+          "name": "Nicholas Vrousalis"
+        }
+      ],
+      "content_text": "Exploitation is domination for self-enrichment, a “dividend of servitude”, so capitalist employment is unjust even with fair exchange.\n\nThe leading analytic account linking exploitation to domination; reviewed in Economics & Philosophy and answered by Ferguson and Veneziani in Analysis (2024).\n\nWay in: Vrousalis, “Exploitation: A primer”, Philosophy Compass (2018)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "published": "2023",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s6f9c4af6f174",
+      "url": "https://ideas.repec.org/a/mes/postke/v41y2018i1p139-155.html",
+      "external_url": "https://ideas.repec.org/a/mes/postke/v41y2018i1p139-155.html",
+      "title": "Money and Totality",
+      "authors": [
+        {
+          "name": "Fred Moseley"
+        }
+      ],
+      "content_text": "A “macro-monetary” reading: Marx’s theory is monetary throughout, total surplus value is fixed before its distribution, so there is no transformation problem.\n\nThe most debated recent book on the transformation problem, with review essays and rejoinders in the Journal of Post Keynesian Economics and World Review of Political Economy.\n\nWay in: John Smithin, review essay, JPKE (2018)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "value-dialectic-and-critical-theory",
+        "published": "2016",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s6815a66825fa",
+      "url": "https://ndpr.nd.edu/reviews/making-the-social-world-the-structure-of-human-civilization/",
+      "external_url": "https://ndpr.nd.edu/reviews/making-the-social-world-the-structure-of-human-civilization/",
+      "title": "Making the Social World",
+      "authors": [
+        {
+          "name": "John Searle"
+        }
+      ],
+      "content_text": "All institutional reality comes from one linguistic operation, declaring status functions, which rests on collective intentionality.\n\nThe reference position in social ontology and the explicit foil for Epstein, Guala and Lawson.\n\nWay in: Savas Tsohatzidis, NDPR",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2010",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s91b94fe4e6b9",
+      "url": "https://ueaeprints.uea.ac.uk/id/eprint/57645/",
+      "external_url": "https://ueaeprints.uea.ac.uk/id/eprint/57645/",
+      "title": "The Ant Trap",
+      "authors": [
+        {
+          "name": "Brian Epstein"
+        }
+      ],
+      "content_text": "Social facts are not built from individuals alone; the work separates what grounds a social fact from what “anchors” the conditions for it.\n\nRobert Sugden answered it in the Journal of Economic Literature; long reviews followed in Philosophy of the Social Sciences and Economics & Philosophy. It is now the framework individualism is argued against.\n\nWay in: Robert Sugden, review essay, JEL (2016)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2015",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "scd9ab6d16a08",
+      "url": "https://air.unimi.it/retrieve/dfa8b99d-2c01-748b-e053-3a05fe0a3a96/GualaPr%c3%a9cisSMA20July2018.pdf",
+      "external_url": "https://air.unimi.it/retrieve/dfa8b99d-2c01-748b-e053-3a05fe0a3a96/GualaPr%c3%a9cisSMA20July2018.pdf",
+      "title": "Understanding Institutions",
+      "authors": [
+        {
+          "name": "Francesco Guala"
+        }
+      ],
+      "content_text": "Institutions are rules in equilibrium; this unifies rule-based and game-theoretic accounts and makes Searle’s constitutive rules dispensable. Money is a central case.\n\nReviewed in NDPR, the Journal of Social Ontology and Economics & Philosophy, with a review symposium in Philosophy of the Social Sciences (2018). It is the obvious deflationary test for value.\n\nWay in: Guala, “Précis of Understanding Institutions” (2018)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2016",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s78feb91601bb",
+      "url": "https://ndpr.nd.edu/news/group-agency-the-possibility-design-and-status-of-corporate-agents/",
+      "external_url": "https://ndpr.nd.edu/news/group-agency-the-possibility-design-and-status-of-corporate-agents/",
+      "title": "Group Agency",
+      "authors": [
+        {
+          "name": "Christian List"
+        },
+        {
+          "name": "Philip Pettit"
+        }
+      ],
+      "content_text": "Group agents are real and, in a functional sense, irreducible to their members; social-choice results show group attitudes cannot simply be aggregated from individual ones.\n\nOver a thousand citations; the standard account of collective agency in philosophy, law and political theory.\n\nWay in: NDPR review",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2011",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s3d890453d252",
+      "url": "https://core.ac.uk/download/83689414.pdf",
+      "external_url": "https://core.ac.uk/download/83689414.pdf",
+      "title": "The Causal Power of Social Structures",
+      "authors": [
+        {
+          "name": "Dave Elder-Vass"
+        }
+      ],
+      "content_text": "A critical-realist theory of emergence: organised groups have causal powers their members lack.\n\nThe main sociological defence of social causal powers.\n\nWay in: Tobias Hansson Wahlberg, “Elder-Vass on the Causal Power of Social Structures”",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2010",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sbe273c33990d",
+      "url": "https://is.muni.cz/publication/2359128/Tony-Lawson-on-money.pdf",
+      "external_url": "https://is.muni.cz/publication/2359128/Tony-Lawson-on-money.pdf",
+      "title": "“Social positioning and the nature of money”, CJE (2016); The Nature of Social Reality (2019)",
+      "authors": [
+        {
+          "name": "Tony Lawson"
+        }
+      ],
+      "content_text": "Money is positioned bank debt; social positioning theory explains how communities organise people and things into roles.\n\nAn editor’s choice in the Cambridge Journal of Economics that set off an exchange with Geoffrey Ingham (2018). It is the most worked-out social ontology of money from a heterodox economist.\n\nWay in: Josef Menšík, “Tony Lawson on money”",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sff4671277aa9",
+      "url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/22584",
+      "external_url": "https://scholarworks.iu.edu/journals/index.php/tmr/article/view/22584",
+      "title": "Making Money",
+      "authors": [
+        {
+          "name": "Christine Desan"
+        }
+      ],
+      "content_text": "Money is an institution designed by political communities; capitalism arrived when England shared money creation with private investors around the Bank of England.\n\nA review essay in Law & Social Inquiry says it intervenes decisively in debates on money’s origin. It anchors the “constitutional” approach to money in law and history.\n\nWay in: The Medieval Review",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2014",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sea7efc71a1f4",
+      "url": "https://www.cambridge.org/core/journals/modern-intellectual-history/article/reading-the-history-of-money-politically-or-ideologically/FC2AA72F5D3AFDCD701BBD934DDA8F04",
+      "external_url": "https://www.cambridge.org/core/journals/modern-intellectual-history/article/reading-the-history-of-money-politically-or-ideologically/FC2AA72F5D3AFDCD701BBD934DDA8F04",
+      "title": "The Currency of Politics",
+      "authors": [
+        {
+          "name": "Stefan Eich"
+        }
+      ],
+      "content_text": "Money is a political institution, traced through theories of money from Aristotle, Locke and Fichte to Marx and Keynes, with a case for democratic money.\n\nWon the 2024 Spitz Prize; symposia in The Review of Politics (with William Clare Roberts) and a review essay in Modern Intellectual History.\n\nWay in: Modern Intellectual History review essay",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2022",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s41bb6f188b32",
+      "url": "https://lpeproject.org/blog/promises-all-the-way-down-a-primer-on-the-money-view/",
+      "external_url": "https://lpeproject.org/blog/promises-all-the-way-down-a-primer-on-the-money-view/",
+      "title": "The New Lombard Street (2011); Money and Empire (2022)",
+      "authors": [
+        {
+          "name": "Perry Mehrling"
+        }
+      ],
+      "content_text": "The “money view”: every monetary system is a hierarchy in which a promise to pay at one level is money for the level below.\n\nThe basis of critical macro-finance, now also used inside central banks (a 2026 BIS paper builds on it).\n\nWay in: “Promises all the way down: a primer on the money view”, LPE Project",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s4978383b31d6",
+      "url": "https://researchonline.lse.ac.uk/id/eprint/110183",
+      "external_url": "https://researchonline.lse.ac.uk/id/eprint/110183",
+      "title": "The Value of Everything",
+      "authors": [
+        {
+          "name": "Mariana Mazzucato"
+        }
+      ],
+      "content_text": "Economics lost its theory of value once price came to define value, which let finance and rent count as value creation.\n\nThe most widely read case for bringing back value theory, reviewed from LSE to Cato. When non-Marxists talk about value now, this is often what they mean.\n\nWay in: LSE Review of Books",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "published": "2018",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s0cd37abd45cc",
+      "url": "https://plato.stanford.edu/entries/measurement-science/",
+      "external_url": "https://plato.stanford.edu/entries/measurement-science/",
+      "title": "Measurement in Science",
+      "authors": [
+        {
+          "name": "Eran Tal"
+        }
+      ],
+      "content_text": "A survey of representational, operationalist, realist and model-based theories of measurement.\n\nWay in: The entry",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "social-ontology-money-and-philosophy-of-economics",
+        "venue": "Stanford Encyclopedia of Philosophy",
+        "published": "2015, revised 2020",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s07477434ef6a",
+      "url": "https://newleftreview.org/issues/ii71/articles/wolfgang-streeck-the-crises-of-democratic-capitalism",
+      "external_url": "https://newleftreview.org/issues/ii71/articles/wolfgang-streeck-the-crises-of-democratic-capitalism",
+      "title": "Buying Time",
+      "authors": [
+        {
+          "name": "Wolfgang Streeck"
+        }
+      ],
+      "content_text": "Since the 1970s, states have bought time for democratic capitalism through inflation, then public debt, then private debt. Conflict between markets and voters is the normal condition, not the postwar boom.\n\nIt set the terms of the “crisis of democratic capitalism” debate, from New Left Review to Thesis Eleven, and links the Frankfurt School to political economy.\n\nWay in: Streeck, “The Crises of Democratic Capitalism”, NLR 71 (2011)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2014; German 2013",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s626b4a8809f2",
+      "url": "https://gelber.munkschool.utoronto.ca/book/crashed-decade-financial-crises-changed-world/",
+      "external_url": "https://gelber.munkschool.utoronto.ca/book/crashed-decade-financial-crises-changed-world/",
+      "title": "Crashed",
+      "authors": [
+        {
+          "name": "Adam Tooze"
+        }
+      ],
+      "content_text": "2008 was a transatlantic crisis of interlocking bank balance sheets, contained by the Federal Reserve’s dollar swap lines. The eurozone crisis, Brexit and Trump were its aftershocks.\n\nWon the 2019 Lionel Gelber Prize; widely treated as the standard history of the crisis.\n\nWay in: Lionel Gelber Prize citation",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2018",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s8a544eccd938",
+      "url": "https://www.imf.org/en/publications/fandd/issues/2018/09/book-review-globalists-end-of-empire-birth-of-neoliberalism-book1",
+      "external_url": "https://www.imf.org/en/publications/fandd/issues/2018/09/book-review-globalists-end-of-empire-birth-of-neoliberalism-book1",
+      "title": "Globalists",
+      "authors": [
+        {
+          "name": "Quinn Slobodian"
+        }
+      ],
+      "content_text": "Neoliberals did not want to shrink the state. They wanted to encase markets in international law and institutions, out of reach of democratic demands.\n\nGeorge Louis Beer Prize; Boston Review called it the definitive history of neoliberalism as a political project. Crack-Up Capitalism (2023) and Hayek’s Bastards (2025) continue it.\n\nWay in: Harold James, IMF Finance & Development (a sceptical review)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2018",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s8d567aea664e",
+      "url": "https://www.historytoday.com/archive/review/capitalism-global-history-sven-beckert-review",
+      "external_url": "https://www.historytoday.com/archive/review/capitalism-global-history-sven-beckert-review",
+      "title": "Empire of Cotton (2014); Capitalism: A Global History (2025)",
+      "authors": [
+        {
+          "name": "Sven Beckert"
+        }
+      ],
+      "content_text": "Capitalism was “born global”: slavery, expropriation and merchant networks across Asia, Africa and Europe came before, and made possible, industrial capitalism.\n\nEmpire of Cotton won the Bancroft Prize. Capitalism (1,300 pages, 2025) was reviewed across The Nation, Jacobin, History Today and the Irish Times, and Piketty calls it a key reference.\n\nWay in: Dinyar Patel, History Today",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s94e564210a13",
+      "url": "https://core.ac.uk/download/147827943.pdf",
+      "external_url": "https://core.ac.uk/download/147827943.pdf",
+      "title": "Stalin, vols 1–2",
+      "authors": [
+        {
+          "name": "Stephen Kotkin"
+        }
+      ],
+      "content_text": "Stalin’s power combined great-power geopolitics with sincere Marxist-Leninist conviction; the regime grew out of Bolshevik ideology, not one man’s pathology.\n\nVolume 1 was a Pulitzer finalist. It is the archival biography every history of Soviet communism now engages, praised by Pipes and Suny and attacked from the Trotskyist left.\n\nWay in: Michael David-Fox, “The Leader and the System” (review forum)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2014, 2017",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s4adf84e64428",
+      "url": "https://newleftreview.org/issues/ii129/articles/javier-moreno-zacares-euphoria-of-the-rentier.pdf",
+      "external_url": "https://newleftreview.org/issues/ii129/articles/javier-moreno-zacares-euphoria-of-the-rentier.pdf",
+      "title": "Rentier Capitalism",
+      "authors": [
+        {
+          "name": "Brett Christophers"
+        }
+      ],
+      "content_text": "In Britain, income now flows mainly to whoever controls scarce assets (land, intellectual property, platforms, infrastructure), and production is organised around them.\n\nNLR gave it a full review and later a survey of his whole work (Durand, NLR 147, 2024). It is central to the “is this still capitalism?” and rent-versus-value debates.\n\nWay in: Javier Moreno Zacarés, “Euphoria of the Rentier?”, NLR 129",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2020",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s729fe174c4f6",
+      "url": "https://doi.org/10.25158/L6.2.18",
+      "external_url": "https://doi.org/10.25158/L6.2.18",
+      "title": "Family Values",
+      "authors": [
+        {
+          "name": "Melinda Cooper"
+        }
+      ],
+      "content_text": "Neoliberals and social conservatives allied around the family as the substitute for the welfare state, reviving the poor-law principle of family responsibility through household debt.\n\nReviewed by William Davies in the LRB and Greta Krippner in the European Journal of Sociology; the key work that took neoliberalism studies beyond economics. Counterrevolution (2024) follows it.\n\nWay in: Michelle Walsh, Lateral (2017)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2017",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s8fadbb072faa",
+      "url": "https://www.phenomenalworld.org/reviews/commercial-capitalism/",
+      "external_url": "https://www.phenomenalworld.org/reviews/commercial-capitalism/",
+      "title": "A Brief History of Commercial Capitalism",
+      "authors": [
+        {
+          "name": "Jairus Banaji"
+        }
+      ],
+      "content_text": "A long era of commercial capitalism from the 12th century organised labour and production on a world scale before industrial capitalism; the production-versus-exchange split is badly posed.\n\nThe main current challenge to Brenner’s account of capitalism’s origins, by a Deutscher Prize winner.\n\nWay in: “Transition Theory”, Phenomenal World (2020)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2020",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "see95bd833a79",
+      "url": "https://escholarship.org/uc/item/4758t3v8",
+      "external_url": "https://escholarship.org/uc/item/4758t3v8",
+      "title": "Histories of Racial Capitalism",
+      "authors": [
+        {
+          "name": "Destin Jenkins"
+        },
+        {
+          "name": "Justin Leroy"
+        }
+      ],
+      "content_text": "Capitalism has been racial since the Atlantic slave trade, drawing value from racial classification; nine historians test Cedric Robinson’s concept case by case.\n\nThe collection that turned “racial capitalism” into a research programme; it is now one of the most contested concepts in Marxist debate.\n\nWay in: Jeremy Leaman, Journal of Law and Political Economy",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "political-economy-and-the-history-of-capitalism-and-communism",
+        "published": "2021",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s6e51c0cf0e2e",
+      "url": "https://opportunityinsights.org/paper/land-of-opportunity/",
+      "external_url": "https://opportunityinsights.org/paper/land-of-opportunity/",
+      "title": "Where Is the Land of Opportunity?",
+      "authors": [
+        {
+          "name": "Raj Chetty"
+        },
+        {
+          "name": "Nathaniel Hendren"
+        },
+        {
+          "name": "Patrick Kline"
+        },
+        {
+          "name": "Emmanuel Saez"
+        }
+      ],
+      "content_text": "Tax records for over 40 million children show that upward mobility varies hugely across US places; high-mobility areas have less segregation and inequality, better schools, more social capital and more stable families.\n\nOver 1,200 citations; it made administrative “big data” the standard for inequality research across economics and sociology.\n\nWay in: Opportunity Insights: paper and data",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "venue": "QJE",
+        "published": "2014",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s7cf10a9a7b80",
+      "url": "https://asanet.org/file/19380",
+      "external_url": "https://asanet.org/file/19380",
+      "title": "Envisioning Real Utopias",
+      "authors": [
+        {
+          "name": "Erik Olin Wright"
+        }
+      ],
+      "content_text": "Socialism means extending “social power” (voluntary association and collective action) over the economy; the book maps feasible institutional alternatives to capitalism.\n\nIt became his presidential address to the American Sociological Association and drew symposia in Socio-Economic Review and New Political Science. It is the reference point for analytic Marxist thinking about alternatives.\n\nWay in: Wright, “Transforming Capitalism through Real Utopias”, ASR (2013)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "published": "2010",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sda860a0a916a",
+      "url": "https://thebaffler.com/latest/capitalisms-new-clothes-morozov",
+      "external_url": "https://thebaffler.com/latest/capitalisms-new-clothes-morozov",
+      "title": "The Age of Surveillance Capitalism",
+      "authors": [
+        {
+          "name": "Shoshana Zuboff"
+        }
+      ],
+      "content_text": "Tech firms turn human experience into behavioural data and sell predictions of behaviour, a new logic of accumulation.\n\nIts vocabulary is now everywhere in discussions of digital capitalism. Evgeny Morozov’s long critique argues it mistakes surveillance for the capitalism doing the work; read the two together.\n\nWay in: Evgeny Morozov, “Capitalism’s New Clothes”, The Baffler (2019)",
+      "tags": [
+        "Must",
+        "contested"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "published": "2019",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sb312d98eb854",
+      "url": "https://matthewdesmond.scholar.princeton.edu/publications/eviction-and-reproduction-urban-poverty",
+      "external_url": "https://matthewdesmond.scholar.princeton.edu/publications/eviction-and-reproduction-urban-poverty",
+      "title": "Evicted",
+      "authors": [
+        {
+          "name": "Matthew Desmond"
+        }
+      ],
+      "content_text": "Eviction is a cause of poverty, not just a symptom; landlords profit from the poor, a form of exploitation in the housing market.\n\nWon the 2017 Pulitzer Prize for General Nonfiction; the research article behind it won two American Sociological Association awards.\n\nWay in: Desmond, “Eviction and the Reproduction of Urban Poverty”, AJS (2012)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "published": "2016",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s3f442a025db0",
+      "url": "https://www.kirkusreviews.com/book-reviews/arlie-russell-hochschild/strangers-in-their-own-land/",
+      "external_url": "https://www.kirkusreviews.com/book-reviews/arlie-russell-hochschild/strangers-in-their-own-land/",
+      "title": "Strangers in Their Own Land",
+      "authors": [
+        {
+          "name": "Arlie Russell Hochschild"
+        }
+      ],
+      "content_text": "Tea Party supporters in Louisiana share a “deep story” of others cutting ahead in line; emotion, not misread self-interest, drives their politics.\n\nA National Book Award finalist and the standard ethnography of right-wing populism, followed by Stolen Pride (2024).\n\nWay in: Kirkus review",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "published": "2016",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "sc39196c89616",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8127482",
+      "external_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8127482",
+      "title": "Intersectionality as Critical Social Theory",
+      "authors": [
+        {
+          "name": "Patricia Hill Collins"
+        }
+      ],
+      "content_text": "Intersectionality should be developed into a full critical social theory organised around relationality, power, inequality, social context, complexity and social justice.\n\nWritten by the field’s leading theorist, with a critical exchange in Contemporary Political Theory (2021). You will meet this framework in almost any social theory venue.\n\nWay in: Contemporary Political Theory critical exchange (2021)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "published": "2019",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s6c8172dcce38",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/auk-2022-2031/html",
+      "external_url": "https://www.degruyterbrill.com/document/doi/10.1515/auk-2022-2031/html",
+      "title": "The Society of Singularities",
+      "authors": [
+        {
+          "name": "Andreas Reckwitz"
+        }
+      ],
+      "content_text": "Late modernity has moved from a social logic of the general to one of the singular, valuing uniqueness in work, culture and consumption, and producing winner-takes-all markets and new class divides.\n\nA German number-one bestseller; Reckwitz won the 2019 Leibniz Prize. With Hartmut Rosa’s work on acceleration and resonance, it is the dominant German theory of the present; Analyse & Kritik ran a symposium on it (2022).\n\nWay in: “The Society of Singularities in ten theses”, Analyse & Kritik",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-sociology-and-social-theory",
+        "published": "2020; German 2017",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s87c0fd23f51e",
+      "url": "https://openresearch-repository.anu.edu.au/items/418c0a8b-e097-49dc-9a70-aacd689851d7/full",
+      "external_url": "https://openresearch-repository.anu.edu.au/items/418c0a8b-e097-49dc-9a70-aacd689851d7/full",
+      "title": "On the People’s Terms",
+      "authors": [
+        {
+          "name": "Philip Pettit"
+        }
+      ],
+      "content_text": "Freedom is non-domination, not being subject to anyone’s arbitrary will; justice and democratic legitimacy both follow from that ideal.\n\nHis Seeley Lectures, discussed in review symposia in Political Theory (2016) and CRISPP (2015). Roberts, Vrousalis and Mau define “impersonal” domination against this personal, republican model.\n\nWay in: Pettit, “On the People’s Terms: A Précis”",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2012",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s4c2f8ceba220",
+      "url": "https://ndpr.nd.edu/reviews/private-government-how-employers-rule-our-lives-and-why-we-dont-talk-about-it/",
+      "external_url": "https://ndpr.nd.edu/reviews/private-government-how-employers-rule-our-lives-and-why-we-dont-talk-about-it/",
+      "title": "Private Government",
+      "authors": [
+        {
+          "name": "Elizabeth Anderson"
+        }
+      ],
+      "content_text": "Firms are private governments: employers hold sanction-backed authority over workers without accountability, a fact hidden by the language of market freedom.\n\nHer Tanner Lectures, reviewed in NDPR, the Harvard Law Review and Economics & Philosophy; they put workplace domination back into political philosophy.\n\nWay in: Wayne Norman, NDPR",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2017",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s823ae210f050",
+      "url": "https://ndpr.nd.edu/reviews/responsibility-for-justice/",
+      "external_url": "https://ndpr.nd.edu/reviews/responsibility-for-justice/",
+      "title": "Responsibility for Justice",
+      "authors": [
+        {
+          "name": "Iris Marion Young"
+        }
+      ],
+      "content_text": "Structural injustice comes from many people acting within accepted rules, as in sweatshop supply chains, and calls for a “social connection” model of responsibility, not one of liability.\n\n“Structural injustice” is now a core term across political theory; reviewed in NDPR, Contemporary Political Theory and Philosophy & Social Criticism. It is the main non-Marxist account of harm without a culprit.\n\nWay in: Mathias Risse, NDPR",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2011",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sffdcc7fb8c10",
+      "url": "https://www.theoryculturesociety.org/blog/review-wendy-brown-undoing-the-demos",
+      "external_url": "https://www.theoryculturesociety.org/blog/review-wendy-brown-undoing-the-demos",
+      "title": "Undoing the Demos",
+      "authors": [
+        {
+          "name": "Wendy Brown"
+        }
+      ],
+      "content_text": "Following Foucault, neoliberalism is a political rationality that remakes every sphere, the self included, on the model of the market, so that homo oeconomicus displaces the citizen.\n\nThe standard Foucauldian account of neoliberalism, the rival to Marxist ones such as Harvey’s and Streeck’s; review symposium in the European Journal of Sociology (with Marion Fourcade).\n\nWay in: Theory, Culture & Society review",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2015",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s76ed2ddb8ba4",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/72B9D11AF1CB82EE00DF6D809EBFF53B/S1537592718002888a.pdf/discussion_of_steven_levitsky_and_daniel_ziblatts_how_democracies_die.pdf",
+      "external_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/72B9D11AF1CB82EE00DF6D809EBFF53B/S1537592718002888a.pdf/discussion_of_steven_levitsky_and_daniel_ziblatts_how_democracies_die.pdf",
+      "title": "How Democracies Die",
+      "authors": [
+        {
+          "name": "Steven Levitsky"
+        },
+        {
+          "name": "Daniel Ziblatt"
+        }
+      ],
+      "content_text": "Democracies now die slowly at the hands of elected leaders, once parties stop gatekeeping and drop the norms of mutual toleration and restraint.\n\nPerspectives on Politics devoted a discussion to it; the reference text of the “democratic backsliding” literature, followed by Tyranny of the Minority (2023).\n\nWay in: “A Discussion of How Democracies Die”, Perspectives on Politics (2018)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2018",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s161c6977cfe2",
+      "url": "https://blogs.lse.ac.uk/usappblog/2019/12/01/book-review-in-the-shadow-of-justice-postwar-liberalism-and-the-remaking-of-political-philosophy-by-katrina-forrester",
+      "external_url": "https://blogs.lse.ac.uk/usappblog/2019/12/01/book-review-in-the-shadow-of-justice-postwar-liberalism-and-the-remaking-of-political-philosophy-by-katrina-forrester",
+      "title": "In the Shadow of Justice",
+      "authors": [
+        {
+          "name": "Katrina Forrester"
+        }
+      ],
+      "content_text": "Rawlsian liberal egalitarianism grew out of postwar conditions, then kept its shape as political philosophy long after those conditions were gone.\n\nA symposium in The Review of Politics (2022) and wide praise, from Seyla Benhabib in The Nation among others.\n\nWay in: Rahel Süß, LSE Review of Books",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2019",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "se99c0c1762d4",
+      "url": "https://blogs.lse.ac.uk/europpblog/2017/01/08/book-review-what-is-populism/",
+      "external_url": "https://blogs.lse.ac.uk/europpblog/2017/01/08/book-review-what-is-populism/",
+      "title": "What Is Populism?",
+      "authors": [
+        {
+          "name": "Jan-Werner Müller"
+        }
+      ],
+      "content_text": "Populism is anti-elitism plus anti-pluralism: the claim to speak exclusively for a morally pure “real people”.\n\nThe most cited definition in political theory, reviewed in Perspectives on Politics, Contemporary Political Theory and Dissent. Read it against the Laclau-inspired left populism it dismisses.\n\nWay in: Theresa Gessler, LSE Review of Books",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-political-science-and-political-theory",
+        "published": "2016",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "sce885b92aae8",
+      "url": "https://newrepublic.com/article/117429/capital-twenty-first-century-thomas-piketty-reviewed",
+      "external_url": "https://newrepublic.com/article/117429/capital-twenty-first-century-thomas-piketty-reviewed",
+      "title": "Capital in the Twenty-First Century (2014; French 2013); also Capital and Ideology (2020)",
+      "authors": [
+        {
+          "name": "Thomas Piketty"
+        }
+      ],
+      "content_text": "When the return on capital exceeds the growth rate (r > g), wealth concentrates; the relative equality of the mid-20th century was an exception produced by war and policy.\n\nKrugman called it the book of the decade, and Solow, a Nobel laureate, backed its core argument. James K. Galbraith’s critique in Dissent of how Piketty defines “capital” bears directly on value theory.\n\nWay in: Robert Solow, “Thomas Piketty Is Right”, New Republic",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "saf7549688425",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2024/popular-information/",
+      "external_url": "https://www.nobelprize.org/prizes/economic-sciences/2024/popular-information/",
+      "title": "Why Nations Fail",
+      "authors": [
+        {
+          "name": "Daron Acemoglu"
+        },
+        {
+          "name": "James Robinson"
+        }
+      ],
+      "content_text": "Inclusive institutions produce prosperity and extractive ones block it; differences in institutions go back to colonial choices.\n\nAcemoglu, Johnson and Robinson won the 2024 Nobel for this research on institutions and prosperity. It is the dominant mainstream account of comparative development and the main rival to Marxist and world-systems explanations.\n\nWay in: Nobel Prize 2024, popular information",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "published": "2012",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "s5849354cb8f9",
+      "url": "https://dspace.mit.edu/handle/1721.1/54195",
+      "external_url": "https://dspace.mit.edu/handle/1721.1/54195",
+      "title": "The Credibility Revolution in Empirical Economics",
+      "authors": [
+        {
+          "name": "Joshua Angrist"
+        },
+        {
+          "name": "Jörn-Steffen Pischke"
+        }
+      ],
+      "content_text": "Empirical economics was transformed by “design-based” research: natural and randomised experiments built to identify causal effects.\n\nIt is now the default standard of evidence across economics and much of political science and sociology, recognised by the 2021 Nobel (Card, Angrist, Imbens). It defines what economists will count as evidence for any claim you make.\n\nWay in: The article (open access)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "venue": "JEP",
+        "published": "2010",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "s045cdb7fbf5a",
+      "url": "https://prospect.org/power/worlds-inequality/",
+      "external_url": "https://prospect.org/power/worlds-inequality/",
+      "title": "Global Inequality",
+      "authors": [
+        {
+          "name": "Branko Milanovic"
+        }
+      ],
+      "content_text": "The “elephant curve”: between 1988 and 2008 the global middle (mostly in Asia) and the global top 1% gained most, while rich countries’ lower middle classes stagnated. Global inequality fell as inequality within countries rose.\n\nThe elephant chart became the most cited picture of globalisation’s winners and losers; Brookings and Milanovic himself have since revised it.\n\nWay in: The American Prospect review",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "published": "2016",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s563ff382111c",
+      "url": "https://www.brookings.edu/articles/mortality-and-morbidity-in-the-21st-century/",
+      "external_url": "https://www.brookings.edu/articles/mortality-and-morbidity-in-the-21st-century/",
+      "title": "Deaths of Despair",
+      "authors": [
+        {
+          "name": "Anne Case"
+        },
+        {
+          "name": "Angus Deaton"
+        }
+      ],
+      "content_text": "Midlife mortality among white Americans without degrees has risen since the late 1990s through drugs, alcohol and suicide, tracking the decline of working-class life since the 1970s.\n\nTheir Brookings Papers findings reshaped debates on class, deindustrialisation and populism; Deaton is a Nobel laureate.\n\nWay in: Brookings summary of “Mortality and Morbidity in the 21st Century”",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "published": "2020",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s5325ab016417",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2023/popular-information/",
+      "external_url": "https://www.nobelprize.org/prizes/economic-sciences/2023/popular-information/",
+      "title": "Career and Family",
+      "authors": [
+        {
+          "name": "Claudia Goldin"
+        }
+      ],
+      "content_text": "Women’s labour-force participation follows a U-shape over development; today’s gender pay gap lies mostly within occupations, driven by jobs that reward long, inflexible hours.\n\n2023 Nobel; the standard economic account of gender and work, which social reproduction theorists engage with.\n\nWay in: Nobel Prize 2023, popular information",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "published": "2021",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s61368787ce01",
+      "url": "https://escholarship.org/uc/item/8rd759x8",
+      "external_url": "https://escholarship.org/uc/item/8rd759x8",
+      "title": "The Deficit Myth",
+      "authors": [
+        {
+          "name": "Stephanie Kelton"
+        }
+      ],
+      "content_text": "A state that issues its own currency is not financially constrained like a household; the real limit on spending is inflation from real resource limits.\n\nIt brought Modern Monetary Theory into mainstream policy debate and drew attacks from Austrian, mainstream and Marxist economists alike. It is the most influential current form of chartalism, which a monetary theory of value has to take a view on.\n\nWay in: Jeremy Leaman, Journal of Law and Political Economy (critical)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "published": "2020",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s9681cd079353",
+      "url": "https://escholarship.org/uc/item/2rh949k3",
+      "external_url": "https://escholarship.org/uc/item/2rh949k3",
+      "title": "The Superiority of Economists",
+      "authors": [
+        {
+          "name": "Marion Fourcade"
+        },
+        {
+          "name": "Etienne Ollion"
+        },
+        {
+          "name": "Yann Algan"
+        }
+      ],
+      "content_text": "Economics dominates the social sciences through insular citation networks, steep hierarchy, high pay and confidence in its own policy authority.\n\nPublished in an economics flagship and now the standard reference in the sociology of economics.\n\nWay in: The article (open access)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-economics-including-the-mainstream",
+        "venue": "JEP",
+        "published": "2015",
+        "label": "Should",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "s06f3ae96e73a",
+      "url": "https://blogs.lse.ac.uk/usappblog/2018/02/25/book-review-the-great-leveler-violence-and-the-history-of-inequality-from-the-stone-age-to-the-twenty-first-century-by-walter-scheidel",
+      "external_url": "https://blogs.lse.ac.uk/usappblog/2018/02/25/book-review-the-great-leveler-violence-and-the-history-of-inequality-from-the-stone-age-to-the-twenty-first-century-by-walter-scheidel",
+      "title": "The Great Leveler",
+      "authors": [
+        {
+          "name": "Walter Scheidel"
+        }
+      ],
+      "content_text": "Over 10,000 years, only violent shocks have substantially reduced inequality: mass-mobilisation war, transformative revolution (Russia and China among them), state collapse and pandemics.\n\nReviewed in the Journal of Economic Literature, the Journal of World-Systems Research and the Business History Review. It is the bleak counterpart to Piketty that anyone writing about equality now has to answer.\n\nWay in: Roberto Iacono, LSE Review of Books",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "published": "2017",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sa878bdca264f",
+      "url": "https://escholarship.org/content/qt2ht571wv/qt2ht571wv.pdf",
+      "external_url": "https://escholarship.org/content/qt2ht571wv/qt2ht571wv.pdf",
+      "title": "The Transformation of the World",
+      "authors": [
+        {
+          "name": "Jürgen Osterhammel"
+        }
+      ],
+      "content_text": "A thematic global history of the long nineteenth century: the modern world formed through linked transformations across regions, not a European story with the rest added on.\n\nReviewed by Frederick Cooper in Public Books, by Vanessa Ogle and in the International Review of Social History. It is the standard global synthesis that sits beside Hobsbawm’s Age trilogy.\n\nWay in: Featured review (open access, UC Berkeley)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "published": "2014; German 2009",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "sd087eea0e4db",
+      "url": "https://blogs.lse.ac.uk/lsereviewofbooks/2017/10/30/book-review-against-the-grain-by-james-c-scott",
+      "external_url": "https://blogs.lse.ac.uk/lsereviewofbooks/2017/10/30/book-review-against-the-grain-by-james-c-scott",
+      "title": "Against the Grain",
+      "authors": [
+        {
+          "name": "James C. Scott"
+        }
+      ],
+      "content_text": "Settled life and farming came millennia before states; early grain states were fragile, coercive and unhealthy, and for most of history most people lived outside them.\n\nOne of The Economist’s best history books of 2017, reviewed in Science. It reopened the large questions of deep history that Graeber and Wengrow then took up.\n\nWay in: Alex Sager, LSE Review of Books",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "published": "2017",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "scee2a3c87f1a",
+      "url": "https://www.nature.com/articles/d41586-018-02964-5",
+      "external_url": "https://www.nature.com/articles/d41586-018-02964-5",
+      "title": "Who We Are and How We Got Here",
+      "authors": [
+        {
+          "name": "David Reich"
+        }
+      ],
+      "content_text": "Genome-wide ancient DNA shows human history as repeated large migrations and population mixtures, including with Neanderthals and Denisovans, overturning older models of continuity.\n\nAncient DNA is now rewriting prehistory; the field’s founder, Svante Pääbo, won the 2022 Nobel Prize. Reviewed in Nature.\n\nWay in: Nature review",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "published": "2018",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sa9b51f58b8cb",
+      "url": "https://anthrobookforum.americananthro.org/?p=95997",
+      "external_url": "https://anthrobookforum.americananthro.org/?p=95997",
+      "title": "The Mushroom at the End of the World",
+      "authors": [
+        {
+          "name": "Anna Lowenhaupt Tsing"
+        }
+      ],
+      "content_text": "Following the matsutake trade, Tsing argues that capitalism lives off “salvage accumulation”, capturing value from precarious, non-capitalist and multispecies worlds it does not organise.\n\nWon the 2016 Victor Turner and Gregory Bateson prizes; the most influential ethnography of the decade in anthropology and the environmental humanities. Its account of value captured from outside production speaks directly to value-form theory.\n\nWay in: American Anthropological Association book forum",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "published": "2015",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "se49a00c9abcc",
+      "url": "https://climate.uchicago.edu/working-papers/the-climate-of-history-four-theses/",
+      "external_url": "https://climate.uchicago.edu/working-papers/the-climate-of-history-four-theses/",
+      "title": "“The Climate of History: Four Theses”, Critical Inquiry (2009); The Climate of History in a Planetary Age (2021)",
+      "authors": [
+        {
+          "name": "Dipesh Chakrabarty"
+        }
+      ],
+      "content_text": "Human-caused climate change collapses the old line between natural and human history: humans are now a geological force, which strains both capital-centred and postcolonial critique.\n\nOne of the most cited humanities essays of the century and the starting point of the Anthropocene debate, in which Malm and Jason W. Moore attack it from the Marxist side.\n\nWay in: The essay, University of Chicago",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sadad777798a8",
+      "url": "https://econpapers.repec.org/RePEc:eee:exehis:v:67:y:2018:i:c:p:1-17",
+      "external_url": "https://econpapers.repec.org/RePEc:eee:exehis:v:67:y:2018:i:c:p:1-17",
+      "title": "The Half Has Never Been Told (2014), with Alan Olmstead and Paul Rhode’s rebuttal (2018)",
+      "authors": [
+        {
+          "name": "Edward Baptist"
+        }
+      ],
+      "content_text": "Baptist argues that slavery’s violent “pushing system” drove cotton productivity and made slavery central to American capitalism; Olmstead and Rhode argue the evidence does not hold.\n\nThe sharpest history-versus-economics clash of the decade, over the “New History of Capitalism” that also includes Beckert. It bears on the racial capitalism debate above.\n\nWay in: Olmstead and Rhode, “Cotton, slavery, and the new history of capitalism”, Explorations in Economic History",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-history-anthropology-and-archaeology",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s91fb1d800cd9",
+      "url": "https://www.pure.ed.ac.uk/ws/files/21474290/RPP.pdf",
+      "external_url": "https://www.pure.ed.ac.uk/ws/files/21474290/RPP.pdf",
+      "title": "Estimating the Reproducibility of Psychological Science",
+      "authors": [
+        {
+          "name": "Open Science Collaboration"
+        }
+      ],
+      "content_text": "When 100 studies from three leading psychology journals were rerun, only about a third replicated, with effects roughly half the original size.\n\nIt began the replication crisis.\n\nWay in: The article (open preprint, Edinburgh)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-mind-culture-and-evolution",
+        "venue": "Science",
+        "published": "2015",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "s4a5a3a6d50d1",
+      "url": "https://weirdpeople.fas.harvard.edu/sites/projects.iq.harvard.edu/files/weirdestpeopleintheworld/files/international_sociology_book_review.pdf",
+      "external_url": "https://weirdpeople.fas.harvard.edu/sites/projects.iq.harvard.edu/files/weirdestpeopleintheworld/files/international_sociology_book_review.pdf",
+      "title": "The Secret of Our Success (2016) and The WEIRDest People in the World (2020)",
+      "authors": [
+        {
+          "name": "Joseph Henrich"
+        }
+      ],
+      "content_text": "Humans succeed through cumulative culture, not individual intelligence. The Western Church’s break-up of kin networks produced an unusually individualist and analytic psychology, which in turn shaped markets, law and science.\n\nCultural evolution is now the main naturalist account of institutions. WEIRDest offers a rival to Marx and Weber on the origins of modernity, and has been attacked by anthropologists and historians for its account of the West.\n\nWay in: International Sociology review (open, on the book’s site)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-mind-culture-and-evolution",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "sa28a94447377",
+      "url": "https://www.thebsps.org/bjps-rob/michael-tomasello-a-natural-history-of-human-morality/",
+      "external_url": "https://www.thebsps.org/bjps-rob/michael-tomasello-a-natural-history-of-human-morality/",
+      "title": "A Natural History of Human Morality (2016); with A Natural History of Human Thinking (2014)",
+      "authors": [
+        {
+          "name": "Michael Tomasello"
+        }
+      ],
+      "content_text": "Joint and collective intentionality evolved for collaboration; “we”-obligations and the norms of a cultural group grow out of it.\n\nIt gives an evolutionary and developmental basis for the collective intentionality that Searle and Gilbert treat as primitive. The Journal of Social Ontology held a symposium on the companion volume.\n\nWay in: Jonathan Birch, BJPS Review of Books",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-mind-culture-and-evolution",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s4cf796f68838",
+      "url": "https://users.ox.ac.uk/~ascch/Celia's%20pdfs/3%20Heyes%202019%20precis.pdf",
+      "external_url": "https://users.ox.ac.uk/~ascch/Celia's%20pdfs/3%20Heyes%202019%20precis.pdf",
+      "title": "Cognitive Gadgets",
+      "authors": [
+        {
+          "name": "Cecilia Heyes"
+        }
+      ],
+      "content_text": "Distinctive human capacities such as imitation, mindreading and language are culturally learned “gadgets” built by general learning mechanisms, not innate modules.\n\nThe strongest challenge to evolutionary psychology’s “innate modules”. Its Behavioral and Brain Sciences précis drew 17 commentaries.\n\nWay in: Heyes, précis in BBS (open, Oxford)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-mind-culture-and-evolution",
+        "published": "2018",
+        "label": "Should",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "s68b98b0477cf",
+      "url": "https://blogs.lse.ac.uk/lsereviewofbooks/2012/08/10/book-review-the-righteous-mind-jonathan-haidt/",
+      "external_url": "https://blogs.lse.ac.uk/lsereviewofbooks/2012/08/10/book-review-the-righteous-mind-jonathan-haidt/",
+      "title": "The Righteous Mind",
+      "authors": [
+        {
+          "name": "Jonathan Haidt"
+        }
+      ],
+      "content_text": "Moral judgement is mainly intuition with reasoning after the fact; liberals and conservatives draw on different “moral foundations” (care, fairness, loyalty, authority, sanctity, liberty).\n\nMoral Foundations Theory is the most widely used framework in political psychology, though it is contested both empirically and philosophically.\n\nWay in: LSE Review of Books",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "wider-conversation-mind-culture-and-evolution",
+        "published": "2012",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s2667ef9a1cbe",
+      "url": "https://www.cambridge.org/core/product/19E259370B761E527FB4ED8E68C344A3/core-reader",
+      "external_url": "https://www.cambridge.org/core/product/19E259370B761E527FB4ED8E68C344A3/core-reader",
+      "title": "Capital: Critique of Political Economy, Volume 1, trans. Paul Reitter, ed. Paul North and Paul Reitter",
+      "authors": [
+        {
+          "name": "Karl Marx"
+        }
+      ],
+      "content_text": "A new text rather than a new argument: the first English translation from the 1872 second edition, the last Marx revised. It keeps his odd value-form wording (the “gelatinous blob” of labour), and its notes draw on recent Marx philology.\n\nIt will be the standard English text to cite for decades. Reviewed in the LRB, TLS, NYTBR, The Nation and Harper’s; won the Helen & Kurt Wolff Translator’s Prize and the MLA’s Lois Roth Award.\n\nWay in: Ulrich Plass, “More Marx, Less Marxism?”, Modern Intellectual History (2025, open access)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Princeton University Press",
+        "published": "2024",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "s16eef9f1c7de",
+      "url": "https://spectrejournal.com/marxs-republican-communism/",
+      "external_url": "https://spectrejournal.com/marxs-republican-communism/",
+      "title": "Citizen Marx: Republicanism and the Formation of Karl Marx’s Social and Political Thought",
+      "authors": [
+        {
+          "name": "Bruno Leipold"
+        }
+      ],
+      "content_text": "Marx’s thought took shape in argument with radical republicans. He kept their idea of freedom as not being subject to arbitrary power, and he made democratic politics central to socialism. Mau answers that without the theory of value, market domination looks like competition rather than the impersonal rule of the commodity form.\n\nWon the Deutscher Memorial Prize (2025) and the ECPR Political Theory Prize. Reviewed in the TLS, Political Theory, Modern Intellectual History, Political Science Quarterly and Dissent.\n\nWay in: Søren Mau, “Marx’s Republican Communism”, Spectre (2025)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Princeton University Press",
+        "published": "2024",
+        "label": "Must"
+      }
+    },
+    {
+      "id": "sc5c08028a8b8",
+      "url": "https://journals.sagepub.com/toc/posa/55/6",
+      "external_url": "https://journals.sagepub.com/toc/posa/55/6",
+      "title": "Nonideal Social Ontology: The Power View",
+      "authors": [
+        {
+          "name": "Åsa Burman"
+        }
+      ],
+      "content_text": "The Searle–Gilbert–Tuomela “standard model” is ideal theory: it models cooperative, transparent institutions and says nothing about oppression. Burman puts social power at the centre instead. She distinguishes deontic, telic, spillover and structural power, some of it hidden from those it acts on, and brings class back into the field.\n\nNDPR called it field-changing (Amie Thomasson), and Philosophy of the Social Sciences devoted a review symposium to it in December 2025 (Ásta, Laitinen, Khalidi, Samuel).\n\nWay in: Burman’s précis and replies, Philosophy of the Social Sciences 55(6) (open access)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Oxford University Press",
+        "published": "2023",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "sb746861383df",
+      "url": "https://spectrejournal.com/no-way-out-but-through-the-portal/",
+      "external_url": "https://spectrejournal.com/no-way-out-but-through-the-portal/",
+      "title": "The Automatic Fetish: The Law of Value in Marx’s Capital",
+      "authors": [
+        {
+          "name": "Beverley Best"
+        }
+      ],
+      "content_text": "Capital Volume 3 is a coherent account of the law of value. Living labour is the only source of value, yet profit, interest and rent seem to generate wealth by themselves, and those appearances are how value rules.\n\nReviewed twice in Marx & Philosophy Review of Books, and in Spectre and H-Net. It extends value-form reading into the volume that covers crisis, credit and rent.\n\nWay in: Sarah Brouillette, “No Way Out but Through (The Portal)”, Spectre (2024)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Verso",
+        "published": "2024",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "s71c2ee95e05e",
+      "url": "https://lrb.co.uk/the-paper/v46/n20/sheila-fitzpatrick/disturbers-of-the-peace",
+      "external_url": "https://lrb.co.uk/the-paper/v46/n20/sheila-fitzpatrick/disturbers-of-the-peace",
+      "title": "To the Success of Our Hopeless Cause: The Many Lives of the Soviet Dissident Movement",
+      "authors": [
+        {
+          "name": "Benjamin Nathans"
+        }
+      ],
+      "content_text": "Drawing on KGB files, diaries and interviews, Nathans shows that after Stalin a small movement chose to hold the Soviet state to its own laws rather than overthrow it. The dissidents were Soviet in outlook and mostly apolitical, yet they helped wear down the regime’s legitimacy.\n\nWon the Pulitzer Prize for General Nonfiction (2025) and the Pushkin House Book Prize, and was shortlisted for the Cundill and Gelber prizes. Reviewed in the LRB, NYRB, TLS and The Nation. It is the standard history of late-Soviet dissent.\n\nWay in: Sheila Fitzpatrick, “Disturbers of the Peace”, LRB (2024)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Princeton University Press",
+        "published": "2024",
+        "label": "Should"
+      }
+    },
+    {
+      "id": "se22b028ba6d0",
+      "url": "https://kieranhealy.org/files/papers/tos-keeping-score.pdf",
+      "external_url": "https://kieranhealy.org/files/papers/tos-keeping-score.pdf",
+      "title": "The Ordinal Society",
+      "authors": [
+        {
+          "name": "Marion Fourcade"
+        },
+        {
+          "name": "Kieran Healy"
+        }
+      ],
+      "content_text": "Digital systems that began by recording social life now rank and score people, firms and goods all the time. This ordinal logic organises markets, selves and citizenship, and it produces a stratification that looks deserved to those who are well classified.\n\nSignals: review symposia in Socio-Economic Review (Chorev, Pardo-Guerra, Krippner, 2025) and the Journal of Cultural Economy (2025, with the authors’ reply), and the 2026 best-book award of the ASA’s CITAMS section.\n\nWay in: The Socio-Economic Review symposium with the authors’ reply (open PDF)",
+      "tags": [
+        "Must"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Harvard University Press",
+        "published": "2024",
+        "label": "Must",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "s689eee35fb61",
+      "url": "https://literaryreview.co.uk/down-with-the-ox-tax",
+      "external_url": "https://literaryreview.co.uk/down-with-the-ox-tax",
+      "title": "Summer of Fire and Blood: The German Peasants’ War",
+      "authors": [
+        {
+          "name": "Lyndal Roper"
+        }
+      ],
+      "content_text": "The 1524–25 rising was a coherent revolutionary movement, not the chaos its victors described. The peasants argued from Reformation theology that serfdom and oppressive lordship broke God’s law, and Luther’s teaching on Christian freedom helped make the revolt possible.\n\nSignals: Cundill History Prize (2025) and Wolfson History Prize (2026); reviewed in the American Historical Review, LRB and NYTBR. It is the first full history of the war in a generation, and now the standard account of the case Engels made famous.\n\nWay in: Peter Marshall, “Down with the Ox Tax!”, Literary Review (free)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Basic Books / John Murray",
+        "published": "2025",
+        "label": "Should",
+        "paywalled": false
+      }
+    },
+    {
+      "id": "sc86faaaaf09e",
+      "url": "https://lareviewofbooks.org/article/chronicles-of-collapse/",
+      "external_url": "https://lareviewofbooks.org/article/chronicles-of-collapse/",
+      "title": "The Burning Earth: An Environmental History of the Last 500 Years",
+      "authors": [
+        {
+          "name": "Sunil Amrith"
+        }
+      ],
+      "content_text": "Five centuries of empire, fossil energy and the drive for freedom from want have reshaped every environment on earth. The freedoms modernity won rest on that energy and are now threatened by it.\n\nSignals: British Academy Book Prize (2025) and Dayton Literary Peace Prize (2025); reviewed in the LRB, NYRB, TLS and Nature. It gives the Anthropocene debates on the map (Chakrabarty, Malm, Saito) a global, five-century history to argue with.\n\nWay in: Erik Loomis, “Chronicles of Collapse”, LARB (2024)",
+      "tags": [
+        "Should"
+      ],
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "W. W. Norton; Penguin in the UK",
+        "published": "2024",
+        "label": "Should"
+      }
+    }
+  ]
+}

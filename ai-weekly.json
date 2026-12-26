@@ -658,7 +658,8 @@
         "label": "strand c",
         "paywalled": false,
         "optional": false,
-        "endorsed": false
+        "endorsed": false,
+        "byline": "reader letter from Stavros Orfeas Zormpalas, with discussion"
       }
     },
     {
@@ -950,7 +951,8 @@
         "label": "strand c",
         "paywalled": false,
         "optional": false,
-        "endorsed": false
+        "endorsed": false,
+        "byline": "Charles-Albert Lehalle (École Polytechnique)"
       }
     },
     {

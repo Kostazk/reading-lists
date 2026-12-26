@@ -141,7 +141,7 @@ Collections that put many voices on one question. Two were listed earlier: the S
 
 **A goal-focused track, not part of the main sequence.**
 
-> The nine units above are general orientation: they map the public argument about AI. This unit is different in kind. It is a working track for one specific project: the epistemology of AI evaluation, and the problem of rendering plural values on a single scale. It is not part of the "start here" path and does not belong in the main sequence. Read it only if you intend to write in this area. It assumes the general units and goes narrow rather than broad.
+> The nine units above are general orientation: they map the public argument about AI. This unit is different in kind. It is not part of the "start here" path and does not belong in the main sequence. Read it only if you intend to write in this area. It assumes the general units and goes narrow rather than broad.
 
 ### Measurement and construct validity
 

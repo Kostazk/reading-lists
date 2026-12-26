@@ -211,7 +211,7 @@
         "venue": "arXiv",
         "published": "2024",
         "label": "Academic",
-        "minutes": 68,
+        "minutes": 66,
         "paywalled": false
       }
     },
@@ -237,7 +237,7 @@
         "venue": "arXiv",
         "published": "2024",
         "label": "Academic",
-        "minutes": 108,
+        "minutes": 105,
         "paywalled": false
       }
     },
@@ -318,7 +318,7 @@
         "venue": "Ethics and Information Technology",
         "published": "2024",
         "label": "Academic",
-        "minutes": 40,
+        "minutes": 39,
         "paywalled": false
       }
     },
@@ -391,7 +391,7 @@
         "venue": "arXiv",
         "published": "2023",
         "label": "Academic",
-        "minutes": 181,
+        "minutes": 171,
         "paywalled": false
       }
     },
@@ -414,6 +414,7 @@
         "venue": "Behavioral and Brain Sciences",
         "published": "2025–26",
         "label": "Academic",
+        "byline": "Anil Seth, with 50 commentaries and a reply",
         "paywalled": true
       }
     },
@@ -589,7 +590,7 @@
         "venue": "Sociologica",
         "published": "2026",
         "label": "Academic",
-        "minutes": 54,
+        "minutes": 52,
         "paywalled": false
       }
     },
@@ -679,6 +680,7 @@
         "venue": "Boston Review",
         "published": "2024",
         "label": "Essay",
+        "byline": "Evgeny Morozov, with replies",
         "minutes": 36,
         "paywalled": false
       }
@@ -914,6 +916,7 @@
         "venue": "Personal essays",
         "published": "2024",
         "label": "Essay",
+        "byline": "Dario Amodei (CEO of Anthropic)",
         "minutes": 67,
         "paywalled": false
       }
@@ -937,6 +940,7 @@
         "venue": "Personal essays",
         "published": "Jan 2026",
         "label": "Essay",
+        "byline": "Dario Amodei (CEO of Anthropic)",
         "minutes": 96,
         "paywalled": false
       }
@@ -966,7 +970,7 @@
         "venue": "arXiv / ICML",
         "published": "2025",
         "label": "Academic",
-        "minutes": 63,
+        "minutes": 62,
         "paywalled": false
       }
     },
@@ -989,7 +993,7 @@
         "venue": "Philosophical Studies",
         "published": "2025",
         "label": "Academic",
-        "minutes": 52,
+        "minutes": 51,
         "paywalled": false
       }
     },
@@ -1059,6 +1063,7 @@
         "venue": "Substack",
         "published": "Feb 2026",
         "label": "Essay",
+        "byline": "Citrini Research, with Alap Shah",
         "minutes": 36,
         "paywalled": false
       }
@@ -1355,7 +1360,7 @@
         "venue": "Learning, Media and Technology",
         "published": "2025",
         "label": "Academic",
-        "minutes": 32,
+        "minutes": 31,
         "paywalled": false
       }
     },
@@ -1380,7 +1385,8 @@
         "section": "unit-7",
         "venue": "American Literature 95(2)",
         "published": "2023",
-        "label": "Academic"
+        "label": "Academic",
+        "byline": "Rita Raley, Jennifer Rhee (eds.)"
       }
     },
     {
@@ -1541,7 +1547,7 @@
         "venue": "Journal of Business Ethics 202",
         "published": "2025",
         "label": "Academic",
-        "minutes": 51,
+        "minutes": 50,
         "paywalled": false
       }
     },
@@ -1694,7 +1700,7 @@
         "venue": "FAccT",
         "published": "2021",
         "label": "Academic",
-        "minutes": 52,
+        "minutes": 50,
         "paywalled": false
       }
     },
@@ -1729,7 +1735,7 @@
         "venue": "NeurIPS Datasets and Benchmarks",
         "published": "2021",
         "label": "Academic",
-        "minutes": 36,
+        "minutes": 34,
         "paywalled": false
       }
     },
@@ -1840,7 +1846,8 @@
         "section": "unit-10",
         "venue": "Harvard University Press",
         "published": "1997",
-        "label": "Book"
+        "label": "Book",
+        "byline": "Ruth Chang (ed.)"
       }
     },
     {
@@ -1862,7 +1869,7 @@
         "venue": "Minds and Machines 30(3)",
         "published": "2020",
         "label": "Academic",
-        "minutes": 63,
+        "minutes": 62,
         "paywalled": false
       }
     },
@@ -1913,7 +1920,7 @@
         "venue": "ICML (PMLR 235)",
         "published": "2024",
         "label": "Academic",
-        "minutes": 36,
+        "minutes": 32,
         "paywalled": false
       }
     },

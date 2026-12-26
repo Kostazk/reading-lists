@@ -7,6 +7,7 @@
   "language": "en",
   "_anagnost": {
     "about": "Sections and reading details for the Anagnost app",
+    "shortTitle": "AI syllabus",
     "sections": [
       {
         "id": "unit-1",

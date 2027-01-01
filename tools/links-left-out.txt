@@ -1,0 +1,11 @@
+# Links of the readable lists that are not in the feeds, one a line.
+# Known gaps when the check was added (1 January 2027). Delete a line once its
+# link is in the feed; do not add lines only to make the check pass.
+https://scottaaronson.blog/?p=10379
+https://henryfarrell.net/?p=2805
+https://lifeandletters.la.utexas.edu/2026/04/chatgpt-and-the-meaning-of-life/
+https://eur-lex.europa.eu/eli/reg/2024/1689/en
+# "Keeping up": places to follow, not pieces to read.
+https://www.programmablemutter.com/
+https://www.normaltech.ai/
+https://www.thealgorithmicbridge.com/

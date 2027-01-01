@@ -1611,7 +1611,13 @@
         "byline": "Karl Marx",
         "kind": "book",
         "whyItMatters": "It will be the standard English text to cite for decades. Reviewed in the LRB, TLS, NYTBR, The Nation and Harper’s; won the Helen & Kurt Wolff Translator’s Prize and the MLA’s Lois Roth Award.",
-        "wayIn": "Ulrich Plass, “More Marx, Less Marxism?”, Modern Intellectual History (2025, open access)"
+        "wayIn": "Ulrich Plass, “More Marx, Less Marxism?”, Modern Intellectual History (2025, open access)",
+        "evidence": [
+          {
+            "title": "The book: Princeton University Press",
+            "url": "https://press.princeton.edu/index%2ephp/books/hardcover/9780691190075/capital"
+          }
+        ]
       }
     },
     {
@@ -1636,7 +1642,13 @@
         "byline": "Bruno Leipold",
         "kind": "book",
         "whyItMatters": "Won the Deutscher Memorial Prize (2025) and the ECPR Political Theory Prize. Reviewed in the TLS, Political Theory, Modern Intellectual History, Political Science Quarterly and Dissent.",
-        "wayIn": "Søren Mau, “Marx’s Republican Communism”, Spectre (2025)"
+        "wayIn": "Søren Mau, “Marx’s Republican Communism”, Spectre (2025)",
+        "evidence": [
+          {
+            "title": "The book: Princeton University Press",
+            "url": "https://press.princeton.edu/index%2ephp/node/50121"
+          }
+        ]
       }
     },
     {
@@ -1662,7 +1674,13 @@
         "byline": "Åsa Burman",
         "kind": "book",
         "whyItMatters": "NDPR called it field-changing (Amie Thomasson), and Philosophy of the Social Sciences devoted a review symposium to it in December 2025 (Ásta, Laitinen, Khalidi, Samuel).",
-        "wayIn": "Burman’s précis and replies, Philosophy of the Social Sciences 55(6) (open access)"
+        "wayIn": "Burman’s précis and replies, Philosophy of the Social Sciences 55(6) (open access)",
+        "evidence": [
+          {
+            "title": "The book: PhilPapers",
+            "url": "https://api.philpapers.org/rec/BURNSO-3"
+          }
+        ]
       }
     },
     {
@@ -1687,7 +1705,13 @@
         "byline": "Beverley Best",
         "kind": "book",
         "whyItMatters": "Reviewed twice in Marx & Philosophy Review of Books, and in Spectre and H-Net. It extends value-form reading into the volume that covers crisis, credit and rent.",
-        "wayIn": "Sarah Brouillette, “No Way Out but Through (The Portal)”, Spectre (2024)"
+        "wayIn": "Sarah Brouillette, “No Way Out but Through (The Portal)”, Spectre (2024)",
+        "evidence": [
+          {
+            "title": "The book: Verso",
+            "url": "https://www.versobooks.com/en-gb/products/3032-the-automatic-fetish"
+          }
+        ]
       }
     },
     {
@@ -1712,7 +1736,13 @@
         "byline": "Benjamin Nathans",
         "kind": "book",
         "whyItMatters": "Won the Pulitzer Prize for General Nonfiction (2025) and the Pushkin House Book Prize, and was shortlisted for the Cundill and Gelber prizes. Reviewed in the LRB, NYRB, TLS and The Nation. It is the standard history of late-Soviet dissent.",
-        "wayIn": "Sheila Fitzpatrick, “Disturbers of the Peace”, LRB (2024)"
+        "wayIn": "Sheila Fitzpatrick, “Disturbers of the Peace”, LRB (2024)",
+        "evidence": [
+          {
+            "title": "The book: Princeton University Press",
+            "url": "https://press.princeton.edu/node/65478"
+          }
+        ]
       }
     },
     {
@@ -1741,7 +1771,13 @@
         "byline": "Marion Fourcade and Kieran Healy",
         "kind": "book",
         "whyItMatters": "Review symposia in Socio-Economic Review (Chorev, Pardo-Guerra, Krippner, 2025) and the Journal of Cultural Economy (2025, with the authors’ reply), and the 2026 best-book award of the ASA’s CITAMS section.",
-        "wayIn": "The Socio-Economic Review symposium with the authors’ reply (open PDF)"
+        "wayIn": "The Socio-Economic Review symposium with the authors’ reply (open PDF)",
+        "evidence": [
+          {
+            "title": "The book: Kieran Healy’s site",
+            "url": "https://www.kieranhealy.org/publications/tos"
+          }
+        ]
       }
     },
     {
@@ -1767,7 +1803,13 @@
         "byline": "Lyndal Roper",
         "kind": "book",
         "whyItMatters": "Cundill History Prize (2025) and Wolfson History Prize (2026); reviewed in the American Historical Review, LRB and NYTBR. It is the first full history of the war in a generation, and now the standard account of the case Engels made famous.",
-        "wayIn": "Peter Marshall, “Down with the Ox Tax!”, Literary Review (free)"
+        "wayIn": "Peter Marshall, “Down with the Ox Tax!”, Literary Review (free)",
+        "evidence": [
+          {
+            "title": "The book: Hachette",
+            "url": "https://www.hachettebookgroup.com/titles/lyndal-roper/summer-of-fire-and-blood/9781541647046"
+          }
+        ]
       }
     },
     {
@@ -1792,7 +1834,230 @@
         "byline": "Sunil Amrith",
         "kind": "book",
         "whyItMatters": "British Academy Book Prize (2025) and Dayton Literary Peace Prize (2025); reviewed in the LRB, NYRB, TLS and Nature. It gives the Anthropocene debates on the map (Chakrabarty, Malm, Saito) a global, five-century history to argue with.",
-        "wayIn": "Erik Loomis, “Chronicles of Collapse”, LARB (2024)"
+        "wayIn": "Erik Loomis, “Chronicles of Collapse”, LARB (2024)",
+        "evidence": [
+          {
+            "title": "The book: Penguin",
+            "url": "https://penguin.co.uk/books/319429/the-burning-earth-by-amrith-sunil/9780141993867"
+          }
+        ]
+      }
+    },
+    {
+      "id": "s38fbd32c9cb0",
+      "url": "https://www.cambridge.org/core/product/9CB70635CD3B7843EEAA8158C19D58F7/core-reader",
+      "external_url": "https://www.cambridge.org/core/product/9CB70635CD3B7843EEAA8158C19D58F7/core-reader",
+      "title": "The Significance of Christopher Arthur’s The Spectre of Capital",
+      "authors": [
+        {
+          "name": "Geert Reuten"
+        }
+      ],
+      "content_text": "Reuten’s assessment in the Hegel Bulletin’s author-meets-critics on Arthur’s The Spectre of Capital.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Hegel Bulletin",
+        "published": "2026",
+        "paywalled": false,
+        "byline": "Geert Reuten",
+        "kind": "article"
+      }
+    },
+    {
+      "id": "s3def994e056b",
+      "url": "https://www.cambridge.org/core/product/75C6D32EA2F33D80B844643D789A6AEF/core-reader",
+      "external_url": "https://www.cambridge.org/core/product/75C6D32EA2F33D80B844643D789A6AEF/core-reader",
+      "title": "The Road to Hell is Paved with Dialectics: On Christopher J. Arthur’s The Spectre of Capital",
+      "authors": [
+        {
+          "name": "Frank Engster"
+        },
+        {
+          "name": "Eric-John Russell"
+        }
+      ],
+      "content_text": "A sharper critique than Reuten’s, from the same author-meets-critics on Arthur’s The Spectre of Capital.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Hegel Bulletin",
+        "published": "2026",
+        "byline": "Frank Engster and Eric-John Russell",
+        "kind": "article"
+      }
+    },
+    {
+      "id": "s9d692c619b26",
+      "url": "https://link.springer.com/book/9783031132094",
+      "external_url": "https://link.springer.com/book/9783031132094",
+      "title": "Marx’s Theory of Value in Chapter 1 of Capital: A Critique of Heinrich’s Value-Form Interpretation",
+      "authors": [
+        {
+          "name": "Fred Moseley"
+        }
+      ],
+      "content_text": "Moseley aims his macro-monetary reading directly at Heinrich.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Springer",
+        "published": "2023",
+        "byline": "Fred Moseley",
+        "kind": "book"
+      }
+    },
+    {
+      "id": "s0516702ea775",
+      "url": "https://www.jpc.de/jpcng/books/detail/-/art/michael-heinrich-karl-marx-und-die-geburt-der-modernen-gesellschaft/hnum/10946075",
+      "external_url": "https://www.jpc.de/jpcng/books/detail/-/art/michael-heinrich-karl-marx-und-die-geburt-der-modernen-gesellschaft/hnum/10946075",
+      "title": "Karl Marx und die Geburt der modernen Gesellschaft, volume 2",
+      "authors": [
+        {
+          "name": "Michael Heinrich"
+        }
+      ],
+      "content_text": "Volume 2 of Heinrich’s biography of Marx, in German, covering 1841–45. Listed for 18 December 2026.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Schmetterling",
+        "published": "2026",
+        "byline": "Michael Heinrich",
+        "kind": "book"
+      }
+    },
+    {
+      "id": "s402cf045ffe8",
+      "url": "https://isosonline.org/Can-Social-Ontology-Change-the-World",
+      "external_url": "https://isosonline.org/Can-Social-Ontology-Change-the-World",
+      "title": "Can Social Ontology Change the World?",
+      "content_text": "The workshop with which ISOS followed up the turn of analytic social ontology to power.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "International Social Ontology Society",
+        "published": "October 2026",
+        "kind": "workshop"
+      }
+    },
+    {
+      "id": "s47478cee7a04",
+      "url": "https://ndpr.nd.edu/reviews/social-ontology/",
+      "external_url": "https://ndpr.nd.edu/reviews/social-ontology/",
+      "title": "Review of Brian Epstein’s Social Ontology",
+      "content_text": "On the short Cambridge Element (2025) in which Epstein condensed his framework.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Notre Dame Philosophical Reviews",
+        "published": "June 2026",
+        "kind": "review"
+      }
+    },
+    {
+      "id": "s229e3878d490",
+      "url": "https://eprints.gla.ac.uk/397931/",
+      "external_url": "https://eprints.gla.ac.uk/397931/",
+      "title": "Exchange of arguments: work and democracy",
+      "content_text": "An exchange on Honneth’s The Working Sovereign (2024), with Wolfgang Streeck among the critics and a reply from Honneth.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Journal of Political Sociology",
+        "published": "2026",
+        "paywalled": false,
+        "kind": "article"
+      }
+    },
+    {
+      "id": "s3f8af68adca7",
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/auk-2025-2015/html",
+      "external_url": "https://www.degruyterbrill.com/document/doi/10.1515/auk-2025-2015/html",
+      "title": "Forms of Life: Freedom and Inertia in Rahel Jaeggi’s Progress and Regression",
+      "authors": [
+        {
+          "name": "Terry Pinkard"
+        }
+      ],
+      "content_text": "From the focus section that Analyse & Kritik gave Jaeggi’s Progress and Regression.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "Analyse & Kritik",
+        "published": "2025",
+        "paywalled": false,
+        "byline": "Terry Pinkard",
+        "kind": "article"
+      }
+    },
+    {
+      "id": "s822ebd616706",
+      "url": "https://newleftreview.org/issues/ii159/articles/katie-ebner-landy-norm-smuggling",
+      "external_url": "https://newleftreview.org/issues/ii159/articles/katie-ebner-landy-norm-smuggling",
+      "title": "Norm Smuggling?",
+      "authors": [
+        {
+          "name": "Katie Ebner-Landy"
+        }
+      ],
+      "content_text": "A review of Jaeggi’s Progress and Regression.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "New Left Review 159",
+        "published": "2026",
+        "byline": "Katie Ebner-Landy",
+        "kind": "review"
+      }
+    },
+    {
+      "id": "sbe3857a420c9",
+      "url": "https://lrb.co.uk/the-paper/v46/n07/william-davies/antimarket",
+      "external_url": "https://lrb.co.uk/the-paper/v46/n07/william-davies/antimarket",
+      "title": "Antimarket: Capitalism Decarbonised",
+      "authors": [
+        {
+          "name": "William Davies"
+        }
+      ],
+      "content_text": "A review of Christophers’s The Price Is Wrong (2024), which argues that expected profit, not falling prices, decides whether renewables get built.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "London Review of Books",
+        "published": "2024",
+        "byline": "William Davies",
+        "kind": "review"
+      }
+    },
+    {
+      "id": "s383df3f26b01",
+      "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260224EN93836",
+      "external_url": "https://tools.prnewswire.com/en-us/live/20813/release/20260224EN93836",
+      "title": "The 2026 Lionel Gelber Prize shortlist",
+      "content_text": "The shortlist that Beckert’s Capitalism made.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "PR Newswire",
+        "published": "2026",
+        "kind": "announcement"
+      }
+    },
+    {
+      "id": "s7f49813a443b",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
+      "external_url": "https://www.nobelprize.org/prizes/economic-sciences/2025/press-release/",
+      "title": "The 2025 prize in economic sciences: press release",
+      "content_text": "To Joel Mokyr, Philippe Aghion and Peter Howitt, for explaining innovation-driven growth.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "NobelPrize.org",
+        "published": "2025",
+        "kind": "announcement"
+      }
+    },
+    {
+      "id": "s5d35f9ba7dee",
+      "url": "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+      "external_url": "https://www.nobelprize.org/prizes/economic-sciences/2026/summary/",
+      "title": "The 2026 prize in economic sciences: summary",
+      "content_text": "To Robert Hall and Michael Woodford, for the microeconomic foundations of macroeconomic stabilisation.\n\nFrom “What moved” in the December 2026 digest.",
+      "_anagnost": {
+        "section": "digest-2026-12",
+        "venue": "NobelPrize.org",
+        "published": "2026",
+        "kind": "announcement"
       }
     }
   ]
